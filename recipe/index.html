@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-9J7TFD4GZW"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -8,18 +9,12 @@
   gtag('js', new Date());
   gtag('config', 'G-9J7TFD4GZW');
 </script>
-<script>
-window.scrollToForm = function(e) {
-  if(e) e.preventDefault();
-  window.location.href = '/#train';
-};
-</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Nutrition — Kass Diarra</title>
-<meta name="description" content="Low carb, high carb, and craving cutter recipes with full video walkthroughs and macros.">
-<meta property="og:title" content="Nutrition — Kass Diarra">
-<meta property="og:description" content="Low carb, high carb, and craving cutter recipes with full video walkthroughs and macros.">
+<title>Nutrition, Kass Diarra</title>
+<meta name="description" content="High protein recipes with full video walkthroughs and macros, from Dublin personal trainer Kass Diarra.">
+<meta property="og:title" content="Nutrition, Kass Diarra">
+<meta property="og:description" content="High protein recipes with full video walkthroughs and macros, from Dublin personal trainer Kass Diarra.">
 <meta property="og:image" content="https://kasspt.ie/og-image.jpg">
 <meta property="og:url" content="https://kasspt.ie/recipe/">
 <meta property="og:type" content="website">
@@ -27,713 +22,901 @@ window.scrollToForm = function(e) {
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/favicon-180.png">
-<link rel="shortcut icon" href="/favicon-32.png">
-<meta name="theme-color" content="#7c3aed">
+<meta name="theme-color" content="#0a0a0a">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,600;0,700;0,800;0,900;1,700;1,900&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet">
-
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
 <style>
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-img{display:block;max-width:100%}
+*{margin:0;padding:0;box-sizing:border-box}
+img,video{display:block;max-width:100%}
+ul,ol{list-style:none}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit;background:none;border:0;appearance:none;-webkit-appearance:none}
+button{cursor:pointer}
 
 :root{
-  --bg:#0a0a0a;--surface:#111116;--surface2:#18181f;--fg:#f0eeff;
-  --accent:#7c3aed;--accent-bright:#9d5cff;
-  --mid:#6b6b7a;--border:rgba(240,238,255,.08);
-  --f-head:'Barlow Condensed',sans-serif;--f-body:'DM Sans',sans-serif;
-}
-body{background:var(--bg);color:var(--fg);font-family:var(--f-body);overflow-x:hidden}
-
-/* NAV — exact copy */
-.nav-programme{position:relative;color:var(--fg)!important;background:linear-gradient(90deg,rgba(240,238,255,.35) 0%,rgba(240,238,255,.35) 28%,rgba(255,255,255,1) 42%,rgba(195,130,255,1) 50%,rgba(255,255,255,1) 58%,rgba(240,238,255,.35) 72%,rgba(240,238,255,.35) 100%);background-size:300% auto;-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;animation:nav-shimmer 4.2s ease-in-out infinite;opacity:1!important;filter:drop-shadow(0 0 6px rgba(157,92,255,.6))}
-.nav-programme:hover{animation:nav-shimmer 1s ease-in-out infinite;filter:drop-shadow(0 0 10px rgba(157,92,255,.9))}
-@keyframes nav-shimmer{0%{background-position:160% center}100%{background-position:-60% center}}
-.nav-links a.active{
-  opacity:1!important;color:var(--accent-bright)!important;
-  position:relative;
-}
-.nav-links a.active::after{
-  content:'';position:absolute;left:0;right:0;bottom:-6px;height:2px;
-  background:var(--accent-bright);border-radius:1px;
-}
-nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:center;justify-content:space-between;padding:0 48px;height:68px;background:rgba(10,10,10,.92);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}
-.nav-logo{font-family:var(--f-head);font-weight:900;font-size:22px;letter-spacing:.06em;text-transform:uppercase;color:var(--fg);text-decoration:none}
-.nav-logo span{color:var(--accent-bright)}
-.nav-links{display:flex;align-items:center;gap:36px}
-.nav-links a{font-family:var(--f-body);font-size:13px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:var(--fg);text-decoration:none;opacity:.5;transition:opacity .2s}
-.nav-links a:hover,.nav-links a.active{opacity:1}
-.nav-cta{color:#fff!important;opacity:1!important;padding:10px 24px;font-family:var(--f-head)!important;font-size:14px!important;font-weight:700!important;letter-spacing:.1em!important;text-transform:uppercase!important;border:none;border-radius:0.4em;cursor:pointer;background:var(--accent)!important;box-shadow:0px 0px 14px rgba(124,58,237,.35);-webkit-appearance:none;text-decoration:none;transition:background .2s,transform .15s,box-shadow .2s!important}
-.nav-cta:hover{background:var(--accent-bright)!important;transform:translateY(-1px);box-shadow:0px 0px 20px rgba(157,92,255,.5)!important}
-.nav-burger{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:4px;position:relative;z-index:201}
-.nav-burger span{display:block;width:24px;height:2px;background:var(--fg);transition:transform .3s,opacity .3s}
-.nav-burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
-.nav-burger.open span:nth-child(2){opacity:0}
-.nav-burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
-.nav-drawer{display:none;position:fixed;inset:0;background:var(--bg);z-index:199;flex-direction:column;align-items:center;justify-content:center;gap:12px;opacity:0;pointer-events:none;transition:opacity .3s}
-.nav-drawer.open{opacity:1;pointer-events:all}
-.nav-drawer a{font-family:var(--f-head);font-weight:900;font-size:clamp(36px,10vw,64px);letter-spacing:.04em;text-transform:uppercase;color:var(--fg);text-decoration:none;opacity:0;transform:translateY(20px);transition:opacity .35s,transform .35s,color .2s}
-.nav-drawer.open a{opacity:1;transform:none}
-.nav-drawer.open a:nth-child(1){transition-delay:.05s}
-.nav-drawer.open a:nth-child(2){transition-delay:.1s}
-.nav-drawer.open a:nth-child(3){transition-delay:.15s}
-.nav-drawer a:hover{color:var(--accent-bright)}
-.nav-drawer a.drawer-cta{color:var(--accent-bright)}
-@media(max-width:768px){nav{padding:0 20px}.nav-links{display:none}.nav-burger{display:flex}.nav-drawer{display:flex}}
-
-/* PAGE HERO */
-.page-hero{padding:150px 48px 40px;text-align:center;max-width:820px;margin:0 auto}
-.section-label{font-family:var(--f-body);font-size:11px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--accent-bright);display:flex;align-items:center;justify-content:center;gap:10px;margin-bottom:20px}
-.section-label::before,.section-label::after{content:'';display:block;width:20px;height:1px;background:var(--accent-bright)}
-.page-hero h1{font-family:var(--f-head);font-weight:900;font-size:clamp(44px,7vw,80px);text-transform:uppercase;line-height:.92;letter-spacing:-.01em;margin-bottom:20px}
-.page-hero h1 em{font-style:italic;-webkit-text-stroke:2px var(--accent-bright);color:transparent}
-.page-hero p{color:rgba(240,238,255,.65);font-size:16px;font-weight:300;line-height:1.7;max-width:480px;margin:0 auto}
-
-/* MEAL GUIDE FORM — matches site's f-group/f-input/form-submit pattern exactly */
-.mealguide-section{max-width:760px;margin:0 auto 60px;padding:0 48px}
-.mealguide-box{
-  background:var(--surface);border:1px solid rgba(157,92,255,.3);border-radius:.8em;
-  padding:36px 40px;box-shadow:0 0 30px rgba(124,58,237,.08);
-  text-align:center;
-}
-.mealguide-box .section-label{margin-bottom:14px}
-.mealguide-box h2{font-family:var(--f-head);font-weight:900;font-size:28px;text-transform:uppercase;margin-bottom:8px;line-height:1}
-.mealguide-box h2 em{font-style:italic;color:var(--accent-bright)}
-.mealguide-box>p{font-size:14px;color:var(--mid);max-width:480px;margin:0 auto 8px}
-.mealguide-form{text-align:left;display:grid;grid-template-rows:0fr;opacity:0;transition:grid-template-rows .5s ease,opacity .4s ease,margin-top .5s ease}
-.mealguide-form > *{overflow:hidden;min-height:0}
-.mealguide-form.open{grid-template-rows:1fr;opacity:1;margin-top:16px}
-.mealguide-form > div{grid-row:1;grid-column:1}
-
-.mealguide-open{
-  margin-top:20px;font-family:var(--f-head);font-weight:700;font-size:17px;
-  letter-spacing:.1em;text-transform:uppercase;color:#fff;border:none;
-  padding:18px 40px;cursor:pointer;width:100%;
-  display:flex;align-items:center;justify-content:center;gap:10px;
-  border-radius:.4em;background:var(--accent);
-  box-shadow:0px 0px 18px rgba(124,58,237,.4);-webkit-appearance:none;
-  transition:background .2s,transform .15s,box-shadow .2s;
-}
-.mealguide-open:hover{background:var(--accent-bright);transform:translateY(-2px);box-shadow:0px 0px 24px rgba(157,92,255,.5)}
-.mealguide-open.hidden{display:none}
-.mealguide-box>p.mealguide-done{display:none;margin-top:18px;font-family:var(--f-head);font-weight:700;font-size:15px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent-bright)!important;opacity:0;transition:opacity .4s ease}
-.mealguide-box>p.mealguide-done.show{display:block;animation:mg-fade .4s ease forwards}
-@keyframes mg-fade{to{opacity:1}}
-
-.mealguide-form .form-body{display:flex;flex-direction:column;gap:0}
-.mealguide-form .f-group{border-bottom:1px solid var(--border);padding:18px 0;display:flex;flex-direction:column;gap:6px}
-.mealguide-form .f-group:first-child{border-top:1px solid var(--border)}
-.mealguide-form .f-label{font-family:var(--f-body);font-size:10px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--mid)}
-.mealguide-form .f-input,.mealguide-form .f-select{
-  background:transparent;border:none;outline:none;
-  font-family:var(--f-head);font-weight:700;font-size:18px;
-  letter-spacing:-.01em;color:var(--fg);width:100%;transition:color .2s;
-}
-.mealguide-form .f-input::placeholder{color:rgba(240,238,255,.18)}
-.mealguide-form .f-select{-webkit-appearance:none;cursor:pointer}
-.mealguide-form .f-select option{background:var(--surface);color:var(--fg)}
-.mealguide-form .f-group:focus-within .f-label{color:var(--accent-bright)}
-
-.mealguide-form .form-submit{
-  margin-top:24px;font-family:var(--f-head);font-weight:700;font-size:17px;
-  letter-spacing:.1em;text-transform:uppercase;color:#fff;border:none;
-  padding:18px 40px;cursor:pointer;width:100%;
-  display:flex;align-items:center;justify-content:center;gap:10px;
-  border-radius:.4em;background:var(--accent);
-  box-shadow:0px 0px 18px rgba(124,58,237,.4);-webkit-appearance:none;
-  transition:background .2s,transform .15s,box-shadow .2s;
-}
-.mealguide-form .form-submit:hover{background:var(--accent-bright);transform:translateY(-2px);box-shadow:0px 0px 24px rgba(157,92,255,.5)}
-.mealguide-form .form-submit:active{transform:translateY(0)}
-.mealguide-form .form-submit:disabled{opacity:.6;cursor:default;transform:none}
-.mealguide-form .form-submit .btn-emoji{font-size:20px;line-height:1;display:inline-block;transition:transform .2s}
-.mealguide-form .form-submit:hover .btn-emoji{transform:translate(3px,-3px) rotate(-8deg)}
-
-.mealguide-ok{
-  display:none;flex-direction:column;align-items:center;justify-content:center;
-  text-align:center;padding:48px 24px;gap:12px;
-}
-.mealguide-ok.show{display:flex}
-.mealguide-ok-check{font-family:var(--f-head);font-size:56px;font-weight:900;color:var(--accent-bright);line-height:1}
-.mealguide-ok h3{font-family:var(--f-head);font-weight:900;font-size:24px;text-transform:uppercase;letter-spacing:.02em;color:var(--fg)}
-.mealguide-ok p{font-size:14px;color:var(--mid)}
-
-@media(max-width:640px){
-  .mealguide-section{padding:0 20px}
-  .mealguide-box{padding:26px 22px}
-  .mealguide-form .f-input,.mealguide-form .f-select{font-size:16px}
+  --background:#0a0a0a;
+  --foreground:#f0eeff;
+  --surface:#111116;
+  --surface-2:#18181f;
+  --muted:#7d7c8c;
+  --line:rgba(240,238,255,.1);
+  --line-strong:rgba(240,238,255,.22);
+  --accent:#7c3aed;
+  --accent-2:#9d5cff;
+  --gutter:2.5rem;
+  --section:9rem;
+  --font-display:"Anton",sans-serif;
+  --font-sans:"DM Sans",sans-serif;
+  --expo:cubic-bezier(.16,1,.3,1);
+  --quart:cubic-bezier(.165,.84,.44,1);
 }
 
-/* CATEGORY FLOWING MENU */
-.scroll-nudge{display:flex;justify-content:center;margin:0 auto 40px;padding:0 20px}
-.scroll-nudge-btn{
-  display:inline-flex;align-items:center;justify-content:center;gap:10px;
-  background:var(--surface);border:1.5px solid var(--accent);border-radius:.6em;
-  padding:14px 32px;min-height:44px;cursor:pointer;
-  font-family:var(--f-head);font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;
-  color:var(--accent-bright);
-  animation:nudge-pulse 2s ease-in-out infinite;
-  transition:transform .15s,border-color .2s;
+/* ── Adaptive rem grid ── */
+html{font-size:16px;background:#0a0a0a}
+@media (max-width:1920px){html{font-size:.833333vw}}
+@media (max-width:1440px){html{font-size:1.111111vw}}
+@media (max-width:1024px){html{font-size:1.5625vw}}
+@media (max-width:640px){html{font-size:4.444444vw}:root{--gutter:16px}}
+@media (min-width:641px) and (max-width:1280px){html{font-size:max(1.111111vw,14px)}}
+@media (min-width:641px) and (max-width:1024px){html{font-size:max(1.5625vw,14px)}}
+
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+.lenis.lenis-stopped{overflow:hidden}
+
+body{background:var(--background);color:var(--foreground);font-family:var(--font-sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden;font-size:1.0625rem;line-height:1.6}
+::selection{background:var(--accent-2);color:#0a0a0a}
+
+/* type scale */
+.t-hero{font-size:28rem;line-height:.78}
+.t-display{font-size:7.5rem;line-height:.9}
+.t-h1{font-size:5rem;line-height:.95}
+.t-h2{font-size:3.25rem;line-height:1}
+.t-h3{font-size:1.75rem;line-height:1.15}
+.t-lead{font-size:1.375rem;line-height:1.45}
+.t-body{font-size:1.0625rem;line-height:1.6}
+.t-eyebrow{font-size:.8125rem;line-height:1.2}
+.display{font-family:var(--font-display);font-weight:400;text-transform:uppercase;letter-spacing:-.01em}
+
+.eyebrow{display:flex;align-items:center;gap:.75rem;font-size:.8125rem;line-height:1.2;font-weight:500;text-transform:uppercase;letter-spacing:.22em;color:var(--muted)}
+.eyebrow::before{content:"";width:.5rem;height:.5rem;border-radius:9999px;background:var(--accent-2);flex-shrink:0}
+
+main{position:relative;width:100%;overflow-x:hidden}
+.section{padding:var(--section) var(--gutter)}
+
+/* ── Text reveal primitives ── */
+.ln{display:block;overflow:hidden;padding-bottom:.04em}
+.ln>span{display:block;transform:translateY(110%);opacity:0}
+.reveal-lines.go .ln>span{transform:none;opacity:1;transition:transform .9s var(--expo),opacity .9s var(--expo)}
+.reveal-lines.go .ln:nth-child(2)>span{transition-delay:.09s}
+.reveal-lines.go .ln:nth-child(3)>span{transition-delay:.18s}
+.reveal-lines.go .ln:nth-child(4)>span{transition-delay:.27s}
+
+.fade-up{opacity:0;transform:translateY(16px)}
+.fade-up.go{opacity:1;transform:none;transition:opacity .52s var(--expo),transform .52s var(--expo)}
+.fade-up.slow.go{transition-duration:.62s}
+.fade-up.y60{transform:translateY(60px)}
+.fade-up.y60.go{transform:none}
+
+/* ── Preloader ── */
+.preloader{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:.75rem;padding:var(--gutter);will-change:transform}
+.preloader::before{content:"";position:absolute;inset:0;z-index:-10;background:var(--background)}
+.preloader .pl-brand{font-family:var(--font-display);font-size:1.75rem;line-height:1;text-transform:uppercase;letter-spacing:-.01em}
+.preloader .pl-brand b{font-weight:400;color:var(--accent-2)}
+.preloader .pl-count{font-family:var(--font-display);font-size:7.5rem;line-height:1;font-variant-numeric:tabular-nums}
+.preloader .pl-count i{font-style:normal;color:var(--accent-2)}
+.preloader .pl-brand,.preloader .pl-count{transition:opacity .3s ease-out}
+.preloader.fade .pl-brand,.preloader.fade .pl-count{opacity:0}
+.preloader.wipe{transform:translateY(-100%);transition:transform .65s cubic-bezier(.22,1,.36,1)}
+.preloader.done{pointer-events:none;visibility:hidden}
+@media (min-width:640px){.preloader{flex-direction:row;align-items:flex-end;justify-content:space-between;gap:1rem}}
+
+/* ── Nav ── */
+.site-header{position:fixed;inset-inline:0;top:0;z-index:50;pointer-events:none}
+.site-nav{pointer-events:auto;display:flex;align-items:center;justify-content:space-between;padding:1.5rem var(--gutter);transition:background .4s,backdrop-filter .4s}
+.site-header.scrolled .site-nav{background:rgba(10,10,10,.72);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.logo{display:flex;align-items:center;gap:.75rem}
+.logo .mono{display:grid;place-items:center;width:2.5rem;height:2.5rem;border-radius:9999px;border:1px solid var(--line-strong);font-weight:600;letter-spacing:-.01em;font-size:.95rem}
+.logo .name{display:none;font-size:.8125rem;font-weight:500;text-transform:uppercase;letter-spacing:.22em;color:var(--muted)}
+@media (min-width:640px){.logo .name{display:block}}
+.nav-right{display:flex;align-items:center;gap:2.5rem}
+.nav-links{display:none;gap:2.5rem}
+.nav-links a{position:relative;font-size:.8125rem;font-weight:500;text-transform:uppercase;letter-spacing:.18em;color:var(--muted);transition:color .3s}
+.nav-links a::after{content:"";position:absolute;bottom:-.25rem;left:0;height:1px;width:0;background:var(--accent-2);transition:width .35s var(--expo)}
+.nav-links a:hover{color:var(--foreground)}
+.nav-links a:hover::after{width:100%}
+@media (min-width:1201px){.nav-links{display:flex}}
+
+.app-pill{position:relative;overflow:hidden;display:inline-flex;align-items:center;gap:.5rem;padding:.6rem 1.15rem;border-radius:999px;background:var(--accent);color:#fff;font-size:.8125rem;font-weight:600;text-transform:uppercase;letter-spacing:.14em;white-space:nowrap;box-shadow:0 0 14px rgba(124,58,237,.35);transition:background .2s,box-shadow .2s}
+.app-pill:hover{background:var(--accent-2);box-shadow:0 0 22px rgba(157,92,255,.5)}
+.app-pill svg{width:1rem;height:1rem;position:relative;z-index:1}
+.app-pill span{position:relative;z-index:1}
+.app-pill::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:rgba(255,255,255,.35);transform:skewX(-20deg);animation:shine 2.5s ease-in-out infinite;pointer-events:none}
+@keyframes shine{0%{left:-60%}100%{left:130%}}
+@media (max-width:640px){.app-pill{padding:.5rem .8rem;font-size:.7rem;letter-spacing:.1em}.app-pill .long{display:none}}
+@media (min-width:641px){.app-pill .short{display:none}}
+
+.burger{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:.375rem;width:2.5rem;height:2.5rem;position:relative;z-index:60}
+.burger span{display:block;height:.125rem;width:1.5rem;background:var(--foreground);transition:transform .4s var(--expo),opacity .3s}
+.burger.open span:nth-child(1){transform:translateY(.5rem) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-.5rem) rotate(-45deg)}
+@media (min-width:1201px){.burger{display:none}}
+
+.mobile-menu{position:fixed;inset:0;z-index:55;background:var(--background);display:flex;flex-direction:column;justify-content:center;padding-inline:var(--gutter);opacity:0;pointer-events:none;transition:opacity .45s ease-out}
+.mobile-menu.open{opacity:1;pointer-events:auto}
+.mobile-menu ul{display:flex;flex-direction:column;gap:1rem}
+.mobile-menu a{display:block;font-family:var(--font-display);font-size:3.25rem;line-height:1;text-transform:uppercase;letter-spacing:-.01em;opacity:0;transform:translateY(48px)}
+.mobile-menu a.accent{color:var(--accent-2)}
+.mobile-menu.open a{opacity:1;transform:none;transition:opacity .42s ease-out,transform .42s ease-out}
+@media (min-width:1201px){.mobile-menu{display:none}}
+
+/* ── Hero ── */
+.hero{position:relative;display:flex;flex-direction:column;min-height:100svh;overflow:hidden}
+.hero-top{position:relative;z-index:30;display:flex;flex-direction:column;gap:2rem;padding:7rem var(--gutter) 0}
+@media (min-width:640px){.hero-top{flex-direction:row;align-items:flex-start;justify-content:space-between;padding-top:8rem}}
+.hero-roles{font-family:var(--font-display);font-weight:400;text-transform:uppercase;line-height:1.05;letter-spacing:-.01em;font-size:1.75rem}
+@media (min-width:640px){.hero-roles{font-size:3.25rem}}
+.hero-roles .ln>span{transform:translateY(110%);opacity:0}
+.hero-roles.go .ln>span{transform:none;opacity:1;transition:transform .76s var(--expo),opacity .76s var(--expo)}
+.hero-roles.go .ln:nth-child(2)>span{transition-delay:.08s}
+.hero-roles.go .ln:nth-child(3)>span{transition-delay:.16s}
+.hero-desc{max-width:26rem;color:var(--muted)}
+.hero-desc .cta-row{display:flex;gap:1.5rem;align-items:center;margin-top:1.5rem;flex-wrap:wrap}
+@media (min-width:640px){.hero-desc{text-align:right}.hero-desc .cta-row{justify-content:flex-end}}
+
+.btn{display:inline-flex;align-items:center;gap:.6rem;padding:1rem 1.75rem;border-radius:.4em;background:var(--accent);color:#fff;font-size:.8125rem;font-weight:600;text-transform:uppercase;letter-spacing:.16em;box-shadow:0 0 18px rgba(124,58,237,.4);transition:background .25s,transform .34s ease-out,box-shadow .25s}
+.btn:hover{background:var(--accent-2);transform:translateY(-2px);box-shadow:0 0 26px rgba(157,92,255,.5)}
+.link-ghost{font-size:.8125rem;font-weight:500;text-transform:uppercase;letter-spacing:.16em;color:var(--foreground);border-bottom:1px solid var(--line-strong);padding-bottom:.2rem;transition:color .3s,border-color .3s}
+.link-ghost:hover{color:var(--accent-2);border-color:var(--accent-2)}
+
+.hero-portrait{position:absolute;z-index:20;bottom:0;left:50%;transform:translateX(-50%);height:58vh;width:135vw;pointer-events:none}
+@media (min-width:640px){.hero-portrait{height:72vh;width:min(100vw,77vh)}}
+@media (min-width:1024px){.hero-portrait{height:80vh;width:min(100vw,86vh)}}
+.hero-portrait .liquid{width:100%;height:100%;pointer-events:auto;opacity:0;transform:translateY(3%);transition:opacity 1.1s var(--expo),transform 1.4s var(--expo)}
+.hero-portrait .liquid.go{opacity:1;transform:none}
+.hero-portrait .liquid.missing{display:none}
+.hero-fade{position:absolute;inset-inline:0;bottom:0;z-index:20;height:26vh;background:linear-gradient(to bottom,transparent,#0a0a0a);pointer-events:none}
+.hero-name{position:absolute;z-index:10;inset-inline:0;bottom:0;transform:translateY(6%);display:flex;flex-direction:column;align-items:center;font-family:var(--font-display);font-weight:400;text-transform:uppercase;line-height:.78;letter-spacing:-.01em;color:var(--accent);font-size:13rem}
+@media (min-width:640px){.hero-name{font-size:28rem}}
+.hero-name .row{display:block;white-space:nowrap;overflow:hidden;padding-top:.04em}
+.hero-name .ch{display:inline-block;transform:translateY(100%);opacity:0}
+.hero-name .ch.go{transform:none;opacity:1;transition:transform .9s var(--expo),opacity .9s var(--expo)}
+.scroll-cue{position:absolute;z-index:30;bottom:2rem;left:var(--gutter);display:flex;align-items:center;gap:.75rem;font-size:.8125rem;text-transform:uppercase;letter-spacing:.22em;color:var(--muted)}
+@media (max-width:639px){.hero-top{padding-bottom:64svh}.hero-portrait{height:44svh;width:110vw}.hero-name{transform:none;bottom:25svh}.hero-fade{height:16svh}}
+.scroll-cue::before{content:"";width:2.5rem;height:1px;background:var(--accent-2)}
+
+/* ── Marquee ── */
+.marquee{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:2rem 0}
+.marquee-track{display:flex;width:max-content;flex-wrap:nowrap;animation:marquee 22s linear infinite}
+.marquee-item{display:flex;align-items:center;font-family:var(--font-display);font-size:3.25rem;line-height:1;text-transform:uppercase;letter-spacing:-.01em;white-space:nowrap}
+.marquee-item::after{content:"";margin-inline:2rem;width:.625rem;height:.625rem;border-radius:9999px;background:var(--accent-2)}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ── Grid helpers ── */
+.grid-12{display:grid;grid-template-columns:1fr;gap:3rem}
+@media (min-width:1024px){.grid-12{grid-template-columns:repeat(12,1fr);gap:var(--gutter)}.span-5{grid-column:span 5}.span-6{grid-column:span 6}.span-7{grid-column:span 7}.span-3{grid-column:span 3}}
+.head-row{display:flex;flex-direction:column;gap:1.5rem}
+@media (min-width:640px){.head-row{flex-direction:row;align-items:flex-end;justify-content:space-between}}
+.h-section{margin-top:1.5rem;font-family:var(--font-display);font-weight:400;text-transform:uppercase;letter-spacing:-.01em;line-height:.95;font-size:3.25rem}
+@media (min-width:640px){.h-section.big{font-size:5rem}}
+.h-section em{font-style:normal;color:var(--accent-2)}
+.side-label{font-size:.8125rem;text-transform:uppercase;letter-spacing:.22em;color:var(--muted)}
+
+/* ── Story ── */
+.story-body{margin-top:2rem;max-width:46ch;font-size:1.375rem;line-height:1.45;color:var(--muted)}
+.principles li{display:grid;grid-template-columns:auto 1fr;column-gap:1.5rem;border-top:1px solid var(--line);padding:2rem 0}
+.principles li:last-child{border-bottom:1px solid var(--line)}
+.principles .idx{font-size:1.75rem;line-height:1.15;font-weight:600;font-variant-numeric:tabular-nums;color:var(--accent-2)}
+.principles h3{font-size:1.75rem;line-height:1.15;font-weight:600;letter-spacing:-.01em}
+.principles p{margin-top:.75rem;max-width:44ch;color:var(--muted)}
+@media (min-width:1024px){.principles{padding-top:.5rem}}
+
+/* ── Services (ventures) ── */
+.cards{margin-top:4rem;display:grid;grid-template-columns:1fr;column-gap:var(--gutter);row-gap:4rem}
+@media (min-width:768px){.cards{grid-template-columns:1fr 1fr}.cards li:nth-child(even){margin-top:6rem}}
+@media (min-width:1024px){.cards{grid-template-columns:repeat(3,1fr)}}
+.card .liquid{aspect-ratio:16/11;width:100%;border-radius:.125rem}
+.card-row{margin-top:1.5rem;border-top:1px solid var(--line);padding-top:1.25rem;display:flex;align-items:flex-start;justify-content:space-between;gap:1.5rem}
+.card h3{font-size:1.75rem;line-height:1.15;font-weight:600;letter-spacing:-.01em;transition:color .45s ease-out}
+.card:hover h3{color:var(--accent-2)}
+.card-row p{margin-top:.5rem;max-width:42ch;color:var(--muted)}
+.card-meta{flex-shrink:0;text-align:right}
+.card-meta .k{font-size:.8125rem;text-transform:uppercase;letter-spacing:.18em;color:var(--muted)}
+.card-meta .v{margin-top:.5rem;font-size:.8125rem;font-weight:500;text-transform:uppercase;letter-spacing:.18em;color:var(--accent-2)}
+.card-cat{margin-top:.75rem;font-size:.8125rem;text-transform:uppercase;letter-spacing:.22em;color:var(--muted)}
+.card a.cover{display:block}
+
+/* ── Impact ── */
+.stats{margin-top:4rem;display:grid;grid-template-columns:1fr;border-top:1px solid var(--line)}
+.stat{display:flex;flex-direction:column;gap:1rem;border-bottom:1px solid var(--line);padding:2.5rem 0}
+.stat dd{font-family:var(--font-display);font-size:7.5rem;line-height:1;letter-spacing:-.01em;transition:color .34s ease-out}
+.stat:hover dd{color:var(--accent-2)}
+.stat dt{max-width:20ch;text-transform:uppercase;letter-spacing:.14em;color:var(--muted)}
+@media (min-width:640px){.stats{grid-template-columns:1fr 1fr}.stat:nth-child(2n){border-left:1px solid var(--line);padding-left:2rem}}
+@media (min-width:1024px){.stats{grid-template-columns:repeat(4,1fr)}.stat{padding:3rem 0;border-left:1px solid var(--line);padding-left:2rem}.stat:nth-child(4n+1){border-left:0;padding-left:0}}
+
+/* ── Voices ── */
+.voices-body{margin-top:4rem}
+.voice-btn{width:100%;display:flex;align-items:baseline;gap:1.25rem;border-top:1px solid var(--line);padding:1.75rem 0;text-align:left}
+.voice-list li:last-child .voice-btn{border-bottom:1px solid var(--line)}
+.voice-btn:focus{outline:none}.voice-btn:focus-visible{outline:1px solid var(--accent-2);outline-offset:4px}
+.voice-btn .i{font-size:.8125rem;font-variant-numeric:tabular-nums;letter-spacing:.18em;color:var(--muted);transition:color .3s}
+.voice-btn .nm{display:block;font-size:1.75rem;line-height:1.15;font-weight:600;letter-spacing:-.01em;color:var(--muted);transition:color .3s}
+.voice-btn .rl{display:block;margin-top:.25rem;font-size:.8125rem;text-transform:uppercase;letter-spacing:.18em;color:var(--muted)}
+.voice-btn .rule{margin-left:auto;align-self:center;height:1px;width:0;background:var(--accent-2);transition:width .45s var(--expo)}
+.voice-btn.active .i{color:var(--accent-2)}
+.voice-btn.active .nm{color:var(--foreground)}
+.voice-btn.active .rule{width:2.5rem}
+.feature{display:grid;grid-template-columns:1fr;gap:2.5rem}
+@media (min-width:640px){.feature{grid-template-columns:1fr auto;align-items:start}}
+.feature blockquote{order:2}
+.feature .portrait{order:1}
+@media (min-width:640px){.feature blockquote{order:1}.feature .portrait{order:2;width:16rem}}
+.quote{max-width:30ch;font-size:1.75rem;font-weight:500;line-height:1.3;letter-spacing:-.01em}
+.quote .w{display:inline-block;opacity:0;transform:translateY(18px)}
+.quote .w.go{opacity:1;transform:none;transition:opacity .52s var(--quart),transform .52s var(--quart)}
+.feature footer{margin-top:2rem;font-size:.8125rem;text-transform:uppercase;letter-spacing:.18em;color:var(--muted)}
+.portrait .liquid{aspect-ratio:4/5;width:100%;border-radius:.125rem;opacity:0;transform:scale(1.06)}
+.portrait .liquid.go{opacity:1;transform:none;transition:opacity .64s var(--expo),transform .64s var(--expo)}
+.portrait .sound{margin-top:.75rem;font-size:.75rem;text-transform:uppercase;letter-spacing:.18em;color:var(--muted);display:flex;align-items:center;gap:.5rem;transition:color .3s}
+.portrait .sound:hover{color:var(--foreground)}
+
+/* ── Apply / contact ── */
+.apply{padding-top:var(--section);padding-inline:var(--gutter)}
+.apply-p{margin-top:2rem;max-width:44ch;font-size:1.375rem;line-height:1.45;color:var(--muted)}
+.h-contact{font-size:3.75rem;max-width:18ch}
+@media (max-width:639px){.scroll-cue{display:none}}
+@media (min-width:640px){.h-contact{font-size:7.5rem}}
+.spots{display:flex;align-items:center;gap:.6rem;margin-top:2.5rem;font-size:.8125rem;text-transform:uppercase;letter-spacing:.18em;color:var(--muted)}
+.spots::before{content:"";width:.5rem;height:.5rem;border-radius:9999px;background:var(--accent-2);animation:blink 1.8s ease-in-out infinite}
+@keyframes blink{50%{opacity:.2}}
+.perks{margin-top:2.5rem;display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}
+.perks li{padding:1.25rem 0;border-bottom:1px solid var(--line);font-size:.8125rem;text-transform:uppercase;letter-spacing:.16em;color:var(--muted);display:flex;gap:.75rem;align-items:baseline}
+.perks li:nth-child(odd){padding-right:1rem}
+.perks li b{font-weight:500;color:var(--accent-2);font-variant-numeric:tabular-nums}
+
+.form .f{border-bottom:1px solid var(--line);padding:1.5rem 0;display:flex;flex-direction:column;gap:.5rem}
+.form .f:first-child{border-top:1px solid var(--line)}
+.form label{font-size:.75rem;font-weight:500;text-transform:uppercase;letter-spacing:.18em;color:var(--muted);transition:color .3s}
+.form .f:focus-within label{color:var(--accent-2)}
+.form input,.form select,.form textarea{width:100%;outline:0;font-size:1.75rem;line-height:1.2;font-weight:500;letter-spacing:-.01em;color:var(--foreground)}
+.form select{cursor:pointer}
+.form select option{background:var(--surface);color:var(--foreground)}
+.form textarea{resize:none;min-height:5rem;font-size:1.0625rem;font-weight:400;line-height:1.6}
+.form ::placeholder{color:rgba(240,238,255,.2)}
+.form .f.err{border-bottom-color:var(--accent-2)}
+.f-row{display:grid;grid-template-columns:1fr}
+@media (min-width:640px){.f-row{grid-template-columns:1fr 1fr;column-gap:2rem}.f-row .f:first-child{border-top:1px solid var(--line)}}
+.submit{margin-top:2.5rem;display:inline-flex;align-items:baseline;gap:1rem;font-size:3.25rem;line-height:1;font-family:var(--font-display);text-transform:uppercase;letter-spacing:-.01em;transition:color .34s ease-out,transform .34s ease-out}
+.submit .arr{color:var(--accent-2)}
+.submit:hover{color:var(--accent-2);transform:translateX(14px)}
+.submit:disabled{opacity:.5;pointer-events:none}
+.form-ok{display:none;padding:3rem 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.form-ok.show{display:block}
+.form-ok h3{font-family:var(--font-display);font-size:5rem;line-height:.95;text-transform:uppercase;letter-spacing:-.01em}
+.form-ok h3 em{font-style:normal;color:var(--accent-2)}
+.form-ok p{margin-top:1rem;color:var(--muted)}
+
+.foot{margin-top:var(--section);border-top:1px solid var(--line);padding:3rem 0;display:grid;grid-template-columns:1fr;gap:2.5rem}
+@media (min-width:1024px){.foot{grid-template-columns:repeat(12,1fr)}}
+.sig{font-family:var(--font-display);font-size:3.25rem;line-height:1;text-transform:uppercase;letter-spacing:-.01em}
+.sig b{font-weight:400;color:var(--accent-2)}
+.foot .tag{margin-top:1rem;font-size:.8125rem;text-transform:uppercase;letter-spacing:.22em;color:var(--muted)}
+.socials{display:flex;flex-direction:column;gap:.75rem}
+.socials a{display:inline-flex;align-items:center;gap:0;color:var(--muted);transition:color .3s,gap .3s}
+.socials a::before{content:"";width:0;height:1px;background:var(--accent-2);transition:width .35s var(--expo)}
+.socials a:hover{color:var(--foreground);gap:.6rem}
+.socials a:hover::before{width:1.5rem}
+.copy{font-size:.8125rem;text-transform:uppercase;letter-spacing:.18em;color:var(--muted)}
+.copy a{color:var(--accent-2)}
+@media (min-width:1024px){.copy{text-align:right}}
+
+/* ── LiquidImage ── */
+.liquid{position:relative;overflow:hidden;margin:0;background:var(--surface)}
+.liquid.bare{background:transparent}
+.liquid .media{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.liquid .ph{position:absolute;inset:0;display:grid;place-items:center;background:radial-gradient(130% 130% at 30% 15%,var(--surface-2),var(--background));font-family:var(--font-display);font-size:2.5rem;text-transform:uppercase;letter-spacing:-.01em;color:var(--line-strong);text-align:center;padding:1rem}
+.liquid .veil{position:absolute;inset:0;background:var(--background);mix-blend-mode:color;opacity:.88;pointer-events:none}
+.liquid .glow{position:absolute;inset:0;background:linear-gradient(120deg,transparent 30%,color-mix(in srgb,var(--accent-2) 35%,transparent) 50%,transparent 70%);opacity:0;pointer-events:none;transition:opacity .34s ease-out}
+.liquid .vig{position:absolute;inset:0;background:radial-gradient(120% 120% at 50% 120%,color-mix(in srgb,#0a0a0a 70%,transparent),transparent 60%);pointer-events:none}
+.liquid:hover .glow{opacity:1}
+
+/* ── App form popup ── */
+.appform-overlay{position:fixed;inset:0;z-index:500;background:rgba(5,5,8,.78);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;pointer-events:none;transition:opacity .3s}
+.appform-overlay.open{opacity:1;pointer-events:all}
+.appform-box{position:relative;width:100%;max-width:28rem;background:var(--background);border:1px solid var(--line-strong);border-top:2px solid var(--accent-2);border-radius:.125rem;padding:2.5rem 2rem 2rem;box-shadow:0 30px 80px rgba(0,0,0,.6);transform:translateY(16px) scale(.98);transition:transform .35s var(--expo)}
+.appform-overlay.open .appform-box{transform:none}
+.appform-close{position:absolute;top:.75rem;right:.75rem;width:2.5rem;height:2.5rem;color:var(--muted);font-size:1.6rem;line-height:1}
+.appform-close:hover{color:var(--foreground)}
+.appform-box h2{margin-top:1rem;font-family:var(--font-display);font-size:3.25rem;line-height:.95;text-transform:uppercase;letter-spacing:-.01em}
+.appform-box h2 em{font-style:normal;color:var(--accent-2)}
+.appform-intro{margin-top:.75rem;color:var(--muted)}
+.appform-box .form{margin-top:1.5rem}
+.appform-box .form input{font-size:1.375rem}
+.appform-submit{margin-top:1.75rem;font-size:2.25rem}
+.appform-error{display:none;margin-top:.75rem;font-size:.875rem;color:#ff8a8a}
+.appform-ok{display:none;padding-top:.5rem}
+.appform-ok.show{display:block}
+.appform-ok h3{font-family:var(--font-display);font-size:3.25rem;text-transform:uppercase;line-height:1;color:var(--foreground)}
+.appform-ok p{margin-top:.5rem;color:var(--muted)}
+
+
+/* ── Tablet + mobile compaction ── */
+.grid-12>*,.head-row>*{min-width:0}
+.cdots{display:none}
+@media (max-width:1023px){
+  :root{--section:5rem}
+  .carousel{display:flex!important;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;touch-action:pan-x pan-y;align-items:stretch;scrollbar-width:none;gap:1rem;margin-inline:calc(-1*var(--gutter));padding-inline:var(--gutter);scroll-padding-inline:var(--gutter)}
+  .carousel::-webkit-scrollbar{display:none}
+  .carousel>li{flex:0 0 46%;scroll-snap-align:start;scroll-snap-stop:always;margin-top:0!important}
+  .carousel>li.fade-up,.carousel>li.fade-up.y60{transform:none!important}
+  .cards.carousel{margin-top:2.5rem}
+  .principles.carousel{padding-top:0}
+  .principles.carousel li,.principles.carousel li:last-child{border:1px solid var(--line);border-radius:.25rem;background:var(--surface);padding:1.5rem}
+  .cdots{display:flex;gap:.5rem;justify-content:center;margin-top:1.5rem}
+  .cdots button{width:.45rem;height:.45rem;padding:0;border-radius:9999px;background:var(--line-strong);transition:width .35s var(--expo),background .3s}
+  .cdots button.on{width:1.5rem;background:var(--accent-2)}
 }
-.scroll-nudge-btn:hover{border-color:var(--accent-bright)}
-@media(hover:hover){
-  .scroll-nudge-btn:hover{transform:translateY(2px)}
-}
-.scroll-nudge-arrow{animation:nudge-bounce 1.4s ease-in-out infinite}
-@keyframes nudge-pulse{
-  0%,100%{box-shadow:0 0 0 0 rgba(124,58,237,.45)}
-  50%{box-shadow:0 0 0 9px rgba(124,58,237,0)}
-}
-@keyframes nudge-bounce{
-  0%,50%,100%{transform:translateY(0)}
-  25%{transform:translateY(4px)}
+@media (max-width:640px){
+  html{font-size:3.9vw}
+  :root{--section:3.5rem}
+  .carousel>li{flex-basis:84%}
+  .grid-12{gap:2rem}
+  .hero-top{padding-top:5.5rem;gap:1.25rem}
+  .hero-roles{font-size:1.6rem}
+  .hero-desc{font-size:.95rem}
+  .hero-desc .cta-row{margin-top:1rem;gap:1rem}
+  .btn{padding:.85rem 1.4rem}
+  .marquee{padding:1.1rem 0}
+  .marquee-item{font-size:2rem}
+  .marquee-item::after{margin-inline:1.25rem;width:.45rem;height:.45rem}
+  .h-section,.h-section.big{font-size:2.6rem}
+  .h-contact{font-size:3rem}
+  .head-row{gap:.75rem}
+  .side-label{display:none}
+  .story-body{font-size:1rem;margin-top:1.25rem}
+  .principles li{column-gap:1rem}
+  .principles .idx,.principles h3{font-size:1.25rem}
+  .principles p{font-size:.95rem;margin-top:.5rem}
+  .card h3{font-size:1.3rem}
+  .card-row{margin-top:1rem;padding-top:1rem;gap:1rem}
+  .card-row p{font-size:.9rem}
+  .card-meta .k,.card-meta .v,.card-cat{font-size:.7rem}
+  .stats{grid-template-columns:1fr 1fr;margin-top:2rem}
+  .stat{padding:1.25rem 0;gap:.5rem}
+  .stat:nth-child(2n){border-left:1px solid var(--line);padding-left:1rem}
+  .stat dd{font-size:3.25rem}
+  .stat dt{font-size:.72rem;letter-spacing:.1em}
+  .voices-body{margin-top:2rem}
+  .voice-list{display:flex;gap:.5rem}
+  .voice-list li{flex:1}
+  .voice-btn,.voice-list li:last-child .voice-btn{border:1px solid var(--line);border-radius:999px;padding:.6rem 1rem;gap:.6rem;align-items:center;justify-content:center}
+  .voice-list .voice-btn.active,.voice-list li:last-child .voice-btn.active{border-color:var(--accent-2)}
+  .voice-btn .nm{font-size:1rem}
+  .voice-btn .rl,.voice-btn .rule{display:none}
+  .feature{grid-template-columns:1fr 7.5rem;gap:1rem;align-items:start}
+  .feature blockquote{order:1}.feature .portrait{order:2}
+  .quote{font-size:1.1rem}
+  .feature footer{margin-top:1rem;font-size:.7rem}
+  .portrait .sound{font-size:.62rem;letter-spacing:.12em}
+  .apply-p{font-size:1rem;margin-top:1.25rem}
+  .perks{margin-top:1.5rem}
+  .perks li{font-size:.68rem;padding:.9rem 0;letter-spacing:.1em}
+  .spots{font-size:.7rem}
+  .form .f{padding:1rem 0}
+  .form input,.form select{font-size:max(16px,1.15rem)}
+  .form textarea{font-size:16px;min-height:3.5rem}
+  .submit{font-size:2.25rem;margin-top:1.5rem}
+  .foot{margin-top:3.5rem;padding:2rem 0;gap:1.5rem}
+  .sig{font-size:2.25rem}
 }
 
-.cat-flow-section{max-width:760px;margin:0 auto 56px;padding:0 48px}
-.cat-flow-wrap{
-  background:var(--surface);border:1px solid rgba(157,92,255,.3);border-radius:.8em;
-  overflow:hidden;box-shadow:0 0 24px rgba(124,58,237,.08);
-}
-.cat-flow-wrap .flow-item{
-  height:130px;background:var(--bg);
-  position:relative;z-index:1;
-  transition:box-shadow .35s ease;
-}
-.cat-flow-wrap .flow-item-link{font-size:clamp(24px,4vw,36px);color:var(--fg)}
-.cat-flow-wrap .flow-marquee-part span{font-size:clamp(24px,4vw,36px)}
-.cat-flow-wrap .flow-item.active .flow-item-link{color:var(--accent-bright)}
-.cat-flow-wrap .flow-item.active{box-shadow:inset 0 0 0 2px rgba(157,92,255,.7)}
-
-.cat-flow-wrap .flow-item.kb-glow{
-  box-shadow:0 0 34px rgba(157,92,255,.55),inset 0 0 0 1px rgba(157,92,255,.35);
-  z-index:2;
-}
-.cat-flow-wrap .flow-item.active.kb-glow{
-  box-shadow:0 0 38px rgba(157,92,255,.6),inset 0 0 0 2px rgba(157,92,255,.85);
-}
-@media(hover:hover){
-  .cat-flow-wrap .flow-item:hover{
-    box-shadow:0 0 34px rgba(157,92,255,.55),inset 0 0 0 1px rgba(157,92,255,.35);
-    z-index:2;
-  }
-  .cat-flow-wrap .flow-item.active:hover{
-    box-shadow:0 0 38px rgba(157,92,255,.6),inset 0 0 0 2px rgba(157,92,255,.85);
-  }
+/* ── Shared multi-page bits ── */
+.h-section:first-child,.page-title:first-child,.appform-box h2:first-child{margin-top:0}
+.nav-links a.active{color:var(--foreground)}
+.nav-links a.active::after{width:100%}
+.mobile-menu a.active{color:var(--accent-2)}
+.form-note{margin-top:1rem;font-size:.8125rem;line-height:1.5;color:var(--muted)}
+.form-note a{color:var(--foreground);border-bottom:1px solid var(--line-strong);transition:color .3s,border-color .3s}
+.form-note a:hover{color:var(--accent-2);border-color:var(--accent-2)}
+.page-top{padding:calc(var(--section) + 2rem) var(--gutter) 0}
+.page-title{margin-top:1.5rem;font-family:var(--font-display);font-weight:400;text-transform:uppercase;letter-spacing:-.01em;line-height:.9;font-size:7.5rem}
+.page-title em{font-style:normal;color:var(--accent-2)}
+.page-lead{max-width:34rem;font-size:1.375rem;line-height:1.45;color:var(--muted)}
+.cta-strip{display:flex;flex-direction:column;gap:1.5rem;border-top:1px solid var(--line);padding-top:4rem}
+@media (min-width:768px){.cta-strip{flex-direction:row;align-items:flex-end;justify-content:space-between}}
+.cta-strip h2{font-family:var(--font-display);font-weight:400;text-transform:uppercase;letter-spacing:-.01em;line-height:.95;font-size:5rem}
+.cta-strip h2 em{font-style:normal;color:var(--accent-2)}
+.cta-strip .submit{margin-top:0}
+@media (max-width:640px){
+  .page-top{padding-top:7rem}
+  .page-title{font-size:3.4rem}
+  .page-lead{font-size:1rem}
+  .cta-strip{padding-top:2.5rem}
+  .cta-strip h2{font-size:2.6rem}
 }
 
-.category-results{max-width:1300px;margin:0 auto;padding:0 48px 100px}
-.results-placeholder{
-  text-align:center;color:var(--mid);padding:50px 20px;
-  font-family:var(--f-head);font-weight:700;text-transform:uppercase;letter-spacing:.06em;font-size:14px;
+/* ── Touch + readability pass (phones and tablets) ── */
+.form input,.form select{font-size:max(16px,1.75rem)}
+.form textarea{font-size:max(16px,1.0625rem)}
+.form label{font-size:max(11.5px,.75rem)}
+@media (max-width:1200px){
+  .burger{width:44px;height:44px}
+  .logo .mono{width:40px;height:40px}
+  .app-pill{min-height:40px}
+  .link-ghost{display:inline-block;padding-block:.75rem .35rem}
+  .submit{padding-block:.4rem}
+  .portrait .sound{padding:.6rem 0;font-size:max(11px,.75rem)}
+  .socials a{padding-block:.35rem}
+  .copy a{display:inline-block;padding-block:.3rem}
+  .cdots button{position:relative}
+  .cdots button::after{content:"";position:absolute;inset:-12px -6px}
+  .mobile-menu a{padding-block:.15rem}
 }
-.results-grid{
-  display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,220px));gap:24px;
-  justify-items:center;justify-content:center;
-  opacity:0;transform:translateY(14px);
-  transition:opacity .45s ease,transform .45s ease;
+@media (max-width:640px){
+  html{font-size:3.9vw}
+  .app-pill{font-size:.75rem}
+  .stat dt,.perks li,.spots,.card-meta .k,.card-meta .v,.card-cat,.feature footer,.side-label{font-size:.75rem}
+  .stat dt{letter-spacing:.08em}
+  .form label{font-size:.75rem}
+  .hero-desc{font-size:1rem}
 }
-.results-grid.show{opacity:1;transform:none}
+@media (max-width:380px){html{font-size:4.1vw}}
 
-.recipe-card{background:var(--surface);border:1px solid var(--border);border-radius:.6em;overflow:hidden;cursor:pointer;transition:transform .2s,border-color .2s,box-shadow .2s;width:100%;max-width:220px;text-align:center}
-@media(hover:hover){
-  .recipe-card:hover{transform:translateY(-4px);border-color:rgba(157,92,255,.4);box-shadow:0 8px 28px rgba(124,58,237,.18)}
+/* tablet portrait hero: name above, Kass below, nothing hidden */
+@media (min-width:641px) and (max-width:1100px) and (orientation:portrait){
+  .hero{min-height:max(100svh,1150px)}
+  .hero-portrait{height:52svh;width:min(100vw,62svh)}
+  .hero-name{transform:none;bottom:27svh}
+  .hero-fade{height:14svh}
 }
-.recipe-thumb{position:relative;aspect-ratio:9/16;background:var(--surface2)}
-.recipe-thumb video{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
-.thumb-placeholder{position:absolute;inset:0;display:none;align-items:center;justify-content:center;color:var(--mid);font-size:11px;text-align:center;padding:16px;font-family:var(--f-head);text-transform:uppercase;letter-spacing:.05em;background:var(--surface2)}
-.recipe-thumb.no-video .thumb-placeholder{display:flex}
-.recipe-thumb.no-video video,.recipe-thumb.no-video .play-badge{display:none}
-.cat-tag{position:absolute;top:10px;left:50%;transform:translateX(-50%);z-index:2;font-family:var(--f-head);font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:.3em;background:rgba(10,10,10,.7);border:1px solid rgba(157,92,255,.4);color:var(--accent-bright);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);white-space:nowrap}
-.play-badge{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(10,10,10,.25);transition:background .2s}
-.recipe-card:hover .play-badge{background:rgba(10,10,10,.1)}
-.play-badge svg{filter:drop-shadow(0 2px 8px rgba(0,0,0,.6));transition:transform .2s}
-.recipe-card:hover .play-badge svg{transform:scale(1.15)}
-.recipe-info{padding:14px 14px}
-.recipe-info h3{font-family:var(--f-head);font-weight:800;font-size:15px;text-transform:uppercase;letter-spacing:.01em;margin-bottom:0}
-.recipe-meta{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;font-size:10.5px;color:var(--mid);font-family:var(--f-head);letter-spacing:.04em;text-transform:uppercase}
+.cta-strip .submit,.portrait .sound{white-space:nowrap}
 
-.coming-soon-card{
-  width:100%;max-width:220px;
-  border:1.5px dashed var(--border);border-radius:.6em;
-  padding:32px 20px;
-  display:flex;flex-direction:column;align-items:center;gap:10px;
-  text-align:center;color:var(--mid);
-}
-.coming-soon-icon{color:var(--accent-bright);opacity:.7}
-.coming-soon-card p{font-family:var(--f-head);font-weight:700;font-size:12px;letter-spacing:.05em;text-transform:uppercase;line-height:1.4}
-
-@media(max-width:1024px){
-  .page-hero{padding:130px 32px 32px}
-  .mealguide-section{padding:0 32px}
-  .cat-flow-section{padding:0 32px}
-  .category-results{padding:0 32px 90px}
+/* ── Reduced motion ── */
+@media (prefers-reduced-motion:reduce){
+  .preloader{display:none}
+  .marquee-track,.app-pill::after,.spots::before{animation:none}
+  .ln>span,.hero-name .ch,.fade-up,.quote .w,.portrait .liquid,.hero-portrait .liquid,.mobile-menu a{transform:none!important;opacity:1!important;transition:none!important}
 }
 
-@media(max-width:720px){
-  .page-hero{padding:110px 20px 24px}
-  .mealguide-section{padding:0 20px}
-  .cat-flow-section{padding:0 20px;margin-bottom:36px}
-  .cat-flow-wrap .flow-item{height:84px}
-  .category-results{padding:0 20px 70px}
-  .results-grid{
-    grid-template-columns:repeat(2,1fr);gap:12px;
-    justify-items:stretch;
-  }
-  .results-grid .recipe-card,
-  .results-grid .coming-soon-card{
-    width:100%;max-width:100%;
-  }
-  .recipe-info{padding:10px 10px}
-  .recipe-info h3{font-size:12.5px;line-height:1.25}
-  .cat-tag{font-size:8.5px;padding:3px 7px}
-  .play-badge svg{width:30px;height:30px}
-  .coming-soon-card{padding:22px 14px}
-  .coming-soon-card p{font-size:11px}
-}
+/* ── Page ── */
 
-/* ── DETAIL VIEW ── */
-#detailView{display:none;padding-top:68px}
+.r-head{display:grid;grid-template-columns:1fr;gap:2rem}
+@media (min-width:1024px){.r-head{grid-template-columns:1.3fr 1fr;align-items:end}}
+.r-meta{display:flex;gap:2.5rem;margin-top:2rem;border-top:1px solid var(--line);padding-top:1.5rem}
+.r-meta div{display:flex;flex-direction:column;gap:.25rem}
+.r-meta b{font-family:var(--font-display);font-weight:400;font-size:3.25rem;line-height:1;color:var(--foreground)}
+.r-meta span{font-size:.75rem;text-transform:uppercase;letter-spacing:.18em;color:var(--muted)}
+
+/* category tabs */
+.cats{margin-top:5rem;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cat{position:relative;display:flex;align-items:baseline;gap:1rem;padding:1.75rem 0;text-align:left;border-left:1px solid var(--line);padding-left:2rem}
+.cat:first-child{border-left:0;padding-left:0}
+.cat .i{font-size:.8125rem;letter-spacing:.18em;font-variant-numeric:tabular-nums;color:var(--muted);transition:color .3s}
+.cat .nm{white-space:nowrap;font-family:var(--font-display);font-size:2.4rem;line-height:1;text-transform:uppercase;letter-spacing:-.01em;color:var(--muted);transition:color .3s}
+.cat .ct{white-space:nowrap;margin-left:auto;margin-right:1.5rem;font-size:.8125rem;text-transform:uppercase;letter-spacing:.18em;color:var(--muted)}
+.cat::after{content:"";position:absolute;left:0;bottom:-1px;height:2px;width:0;background:var(--accent-2);transition:width .5s var(--expo)}
+.cat:first-child::after{left:0}
+.cat:not(:first-child)::after{left:2rem}
+.cat:hover .nm{color:var(--foreground)}
+.cat.active .nm{color:var(--foreground)}
+.cat.active .i{color:var(--accent-2)}
+.cat.active::after{width:calc(100% - 2rem)}
+.cat:first-child.active::after{width:calc(100% - 2rem)}
+
+/* recipe grid */
+.rgrid{margin-top:3rem;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--gutter);opacity:0;transform:translateY(14px);transition:opacity .45s var(--expo),transform .45s var(--expo)}
+.rgrid.show{opacity:1;transform:none}
+.rcard{display:flex;flex-direction:column;align-self:start;width:100%;text-align:left;cursor:pointer}
+.rthumb{position:relative;aspect-ratio:9/16;overflow:hidden;border-radius:.125rem;background:radial-gradient(130% 130% at 30% 15%,var(--surface-2),var(--background))}
+.rthumb img,.rthumb video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s var(--expo)}
+.rthumb::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(10,10,10,.75),transparent 45%);pointer-events:none}
+.rcard:hover .rthumb img{transform:scale(1.04)}
+.rplay{position:absolute;z-index:2;left:1rem;bottom:1rem;display:grid;place-items:center;width:3rem;height:3rem;border-radius:9999px;border:1px solid rgba(255,255,255,.35);background:rgba(10,10,10,.35);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);transition:background .3s,border-color .3s}
+.rplay svg{width:1rem;height:1rem;margin-left:2px}
+.rcard:hover .rplay{background:var(--accent);border-color:var(--accent)}
+.rinfo{margin-top:1rem;border-top:1px solid var(--line);padding-top:1rem}
+.rinfo h3{font-size:1.25rem;line-height:1.2;font-weight:600;letter-spacing:-.01em;transition:color .35s}
+.rcard:hover .rinfo h3{color:var(--accent-2)}
+.rinfo p{margin-top:.4rem;font-size:.75rem;text-transform:uppercase;letter-spacing:.16em;color:var(--muted)}
+.rinfo p b{font-weight:500;color:var(--accent-2)}
+.rsoon{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:.75rem;aspect-ratio:9/16;border:1px dashed var(--line-strong);border-radius:.125rem;color:var(--muted);text-align:center;padding:1rem}
+.rsoon b{font-family:var(--font-display);font-weight:400;font-size:2rem;line-height:1;text-transform:uppercase;color:var(--foreground)}
+.rsoon span{font-size:.75rem;text-transform:uppercase;letter-spacing:.18em}
+
+/* meal guide */
+.mg{border-top:1px solid var(--line);padding-top:var(--section)}
+
+/* detail */
+#detailView{display:none}
 #detailView.show{display:block}
 #browseView.hide{display:none}
+.back{display:inline-flex;align-items:center;gap:.6rem;padding:.7rem 1.2rem;border:1px solid var(--line-strong);border-radius:999px;font-size:.75rem;font-weight:500;text-transform:uppercase;letter-spacing:.16em;color:var(--foreground);transition:border-color .3s,background .3s}
+.back:hover{border-color:var(--accent-2);background:rgba(157,92,255,.12)}
+.d-grid{margin-top:3rem;display:grid;grid-template-columns:1fr;gap:3rem}
+@media (min-width:1024px){.d-grid{grid-template-columns:24rem 1fr;gap:5rem;align-items:start}}
+.d-media{position:relative;aspect-ratio:9/16;width:100%;max-width:24rem;overflow:hidden;border-radius:.125rem;background:var(--surface)}
+@media (min-width:1024px){.d-media{position:sticky;top:7rem}}
+.d-media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.d-play{position:absolute;z-index:2;inset:0;display:grid;place-items:center;background:linear-gradient(to top,rgba(10,10,10,.55),transparent 60%);transition:opacity .3s}
+.d-play span{display:grid;place-items:center;width:4.5rem;height:4.5rem;border-radius:9999px;background:var(--accent);box-shadow:0 0 30px rgba(124,58,237,.5);transition:transform .3s var(--expo),background .3s}
+.d-play:hover span{transform:scale(1.08);background:var(--accent-2)}
+.d-play svg{width:1.4rem;height:1.4rem;margin-left:3px}
+.d-media.playing .d-play{opacity:0;pointer-events:none}
+.d-title{margin-top:1rem;font-family:var(--font-display);font-weight:400;text-transform:uppercase;letter-spacing:-.01em;line-height:.92;font-size:5rem}
+.macros{margin-top:2rem;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+.macros div{padding:1.25rem 0;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:.35rem}
+.macros div:not(:nth-child(3n+1)){border-left:1px solid var(--line);padding-left:1.25rem}
+.macros b{font-size:1.375rem;font-weight:600;letter-spacing:-.01em}
+.macros span{font-size:.72rem;text-transform:uppercase;letter-spacing:.16em;color:var(--muted)}
+.d-cols{margin-top:3.5rem;display:grid;grid-template-columns:1fr;gap:3rem}
+@media (min-width:768px){.d-cols{grid-template-columns:1fr 1.3fr}}
+.d-cols h2{font-family:var(--font-display);font-weight:400;font-size:2.25rem;line-height:1;text-transform:uppercase;letter-spacing:-.01em;margin-bottom:1.25rem}
+.ing li{display:flex;gap:.85rem;align-items:flex-start;padding:.85rem 0;border-bottom:1px solid var(--line);cursor:pointer;line-height:1.45}
+.ing li.grp{cursor:default;padding:1.25rem 0 .5rem;border-bottom:0;font-size:.75rem;font-weight:500;text-transform:uppercase;letter-spacing:.18em;color:var(--accent-2)}
+.ing li.grp:first-child{padding-top:0}
+.ing .box{flex:none;width:1.15rem;height:1.15rem;margin-top:.15rem;border:1px solid var(--line-strong);border-radius:.2rem;display:grid;place-items:center;transition:background .2s,border-color .2s}
+.ing .box svg{width:.75rem;height:.75rem;opacity:0;transition:opacity .2s}
+.ing li.done{color:var(--muted)}
+.ing li.done span.t{text-decoration:line-through}
+.ing li.done .box{background:var(--accent);border-color:var(--accent)}
+.ing li.done .box svg{opacity:1}
+.steps{counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:3rem 1fr;gap:1rem;padding:1rem 0;border-bottom:1px solid var(--line);line-height:1.6}
+.steps li::before{content:counter(s,decimal-leading-zero);font-family:var(--font-display);font-size:1.75rem;line-height:1.1;color:var(--accent-2)}
+.d-nav{margin-top:var(--section);display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}
+.d-nav button{display:flex;flex-direction:column;gap:.5rem;padding:2rem 0;text-align:left;transition:color .3s}
+.d-nav button+button{text-align:right;border-left:1px solid var(--line);padding-left:2rem;align-items:flex-end}
+.d-nav small{font-size:.75rem;text-transform:uppercase;letter-spacing:.18em;color:var(--muted)}
+.d-nav b{font-family:var(--font-display);font-weight:400;font-size:2.5rem;line-height:1;text-transform:uppercase;letter-spacing:-.01em;transition:color .3s}
+.d-nav button:hover b{color:var(--accent-2)}
 
-.crumb{
-  position:sticky;top:68px;z-index:150;
-  background:rgba(10,10,10,.92);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
-  border-bottom:1px solid var(--border);
-  margin-bottom:20px;
-}
-.crumb-inner{max-width:1200px;margin:0 auto;padding:18px 48px}
-.crumb button{
-  font-family:var(--f-head);font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
-  color:var(--fg);background:var(--surface);border:1px solid var(--border);cursor:pointer;
-  display:inline-flex;align-items:center;gap:8px;padding:10px 20px 10px 16px;min-height:44px;
-  border-radius:40px;
-  transition:color .2s,background .2s,border-color .2s,transform .15s;
-}
-.crumb button:hover{color:#fff;background:var(--accent);border-color:var(--accent);transform:translateX(-2px)}
-.crumb button svg{transition:transform .2s}
-.crumb button:hover svg{transform:translateX(-3px)}
-
-.recipe-hero{max-width:1200px;margin:20px auto 0;padding:0 48px}
-.hero-media{
-  position:relative;border-radius:.8em;overflow:hidden;
-  background:var(--surface2);
-  width:100%;max-width:380px;aspect-ratio:9/16;
-  margin:0 auto;
-  box-shadow:0 10px 50px rgba(0,0,0,.4),0 0 0 1px rgba(240,238,255,.08);
-}
-.hero-backdrop{display:none}
-.hero-fg{
-  position:absolute;inset:0;width:100%;height:100%;
-  object-fit:cover;display:block;
-}
-.hero-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(10,10,10,.85) 0%,rgba(10,10,10,.1) 40%,transparent 100%);pointer-events:none;z-index:2;transition:opacity .2s}
-.hero-caption{position:absolute;left:24px;bottom:22px;right:24px;z-index:3;transition:opacity .2s}
-.hero-media.playing .hero-overlay,
-.hero-media.playing .hero-caption{
-  opacity:0;pointer-events:none;
-}
-.hero-caption h1{font-family:var(--f-head);font-weight:900;font-size:clamp(22px,5vw,32px);text-transform:uppercase;line-height:1;color:#fff}
-.play-btn-overlay{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:64px;height:64px;border-radius:50%;background:rgba(10,10,10,.55);border:1px solid rgba(240,238,255,.25);display:flex;align-items:center;justify-content:center;cursor:pointer;transition:transform .2s,background .2s;z-index:4}
-.play-btn-overlay:hover{transform:translate(-50%,-50%) scale(1.08);background:var(--accent)}
-.play-btn-overlay.hidden{display:none}
-.hero-media.no-video .hero-placeholder{display:flex}
-.hero-media .hero-placeholder{position:absolute;inset:0;display:none;align-items:center;justify-content:center;color:var(--mid);font-family:var(--f-head);text-transform:uppercase;letter-spacing:.05em;font-size:13px;background:var(--surface2);z-index:1}
-.hero-media.no-video .hero-fg,.hero-media.no-video .play-btn-overlay{display:none}
-
-.recipe-body{max-width:1200px;margin:0 auto;padding:56px 48px 48px;display:grid;grid-template-columns:320px 1fr;gap:56px;align-items:start}
-.ingredients-panel{background:var(--surface);border:1px solid var(--border);border-radius:.6em;padding:28px;position:sticky;top:88px}
-.ingredients-panel h2{font-family:var(--f-head);font-weight:800;font-size:20px;text-transform:uppercase;margin-bottom:6px}
-.serves-note{font-size:12px;color:var(--mid);margin-bottom:20px}
-.ingredients-panel ul{list-style:none}
-.ingredients-panel li{display:flex;align-items:flex-start;gap:10px;padding:12px 0;border-bottom:1px solid var(--border);font-size:14.5px;line-height:1.4}
-.ingredients-panel li:last-child{border-bottom:none}
-.ingredients-panel li input[type=checkbox]{margin-top:2px;accent-color:var(--accent);width:19px;height:19px;flex-shrink:0}
-.ingredient-group-label{
-  display:block;font-family:var(--f-head);font-size:12px;font-weight:800;letter-spacing:.08em;
-  text-transform:uppercase;color:var(--accent-bright);border-bottom:none!important;
-  padding:14px 0 4px!important;
-}
-.ingredient-group-label:first-child{padding-top:0!important}
-
-.method-panel h2{font-family:var(--f-head);font-weight:800;font-size:20px;text-transform:uppercase;margin-bottom:22px}
-
-.recipe-nav-pair{
-  display:flex;gap:16px;flex-wrap:wrap;
-  max-width:1200px;margin:0 auto 80px;padding:0 48px;
-}
-.next-recipe{
-  display:flex;align-items:center;justify-content:center;gap:14px;
-  flex:1 1 260px;padding:22px 24px;
-  background:linear-gradient(135deg,var(--surface) 0%,var(--surface2) 100%);
-  border:1px solid rgba(157,92,255,.3);border-radius:.8em;
-  cursor:pointer;
-  box-shadow:0 0 24px rgba(124,58,237,.08);
-  transition:border-color .2s,box-shadow .2s,transform .15s;
-}
-.next-recipe:hover{border-color:rgba(157,92,255,.6);box-shadow:0 0 32px rgba(124,58,237,.18);transform:translateY(-2px)}
-.next-recipe-text{display:flex;flex-direction:column;text-align:left}
-.next-recipe-label{
-  font-family:var(--f-head);font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
-  color:var(--accent-bright);
-}
-.next-recipe-title{
-  font-family:var(--f-head);font-weight:900;font-size:20px;text-transform:uppercase;
-  color:var(--fg);
-}
-.next-recipe svg{color:var(--accent-bright);flex-shrink:0;transition:transform .2s}
-.next-recipe:hover svg{transform:translateX(5px)}
-.prev-recipe:hover svg{transform:translateX(-5px)}
-
-/* ── FLOWING MENU — shared mechanics, used by the category selector ── */
-.flow-item{
-  position:relative;overflow:hidden;border-top:1px solid var(--border);
-  height:76px;
-}
-.flow-item:first-child{border-top:none}
-.flow-item-link{
-  display:flex;align-items:center;justify-content:center;height:100%;
-  position:relative;z-index:1;cursor:pointer;
-  font-family:var(--f-head);font-weight:900;font-size:clamp(18px,3vw,26px);
-  text-transform:uppercase;color:var(--fg);text-decoration:none;
-  transition:color .2s;
-}
-.flow-item-link:focus-visible{
-  outline:2px solid var(--accent-bright);outline-offset:-4px;
-  border-radius:.3em;
-}
-.flow-marquee{
-  position:absolute;top:0;left:0;width:100%;height:100%;
-  overflow:hidden;pointer-events:none;z-index:2;
-  background:var(--accent);
-  transform:translate3d(0,101%,0);
-}
-.flow-marquee-inner-wrap{height:100%;width:100%;overflow:hidden}
-.flow-marquee-inner{display:flex;align-items:center;position:relative;height:100%;width:max-content;will-change:transform}
-.flow-marquee-part{display:flex;align-items:center;flex-shrink:0}
-.flow-marquee-part span{
-  white-space:nowrap;text-transform:uppercase;font-weight:900;
-  font-family:var(--f-head);font-size:clamp(18px,3vw,26px);line-height:1;
-  padding:0 24px;color:#fff;
-}
-@media(hover:none){
-  .flow-marquee{display:none}
+@media (max-width:1023px){.rgrid{grid-template-columns:repeat(4,minmax(0,1fr));gap:1.25rem}.cat .nm{font-size:2rem}.cat .ct{display:none}}
+@media (max-width:640px){
+  .r-meta{gap:1.5rem;margin-top:1.5rem}
+  .r-meta b{font-size:2.25rem}
+  .r-meta span{font-size:.75rem;letter-spacing:.1em}
+  .cats{margin-top:2.5rem;display:flex;gap:.5rem;border:0;overflow-x:auto;scrollbar-width:none;margin-inline:calc(-1*var(--gutter));padding-inline:var(--gutter)}
+  .cats::-webkit-scrollbar{display:none}
+  .cat,.cat:first-child{flex:none;min-height:44px;border:1px solid var(--line);border-radius:999px;padding:.6rem 1rem;gap:.5rem;align-items:center}
+  .cat::after{display:none}
+  .cat .nm{font-family:var(--font-sans);font-size:.9rem;font-weight:600;text-transform:none;letter-spacing:0}
+  .cat .i{display:none}
+  .cat .ct{margin:0;font-size:.72rem;letter-spacing:.06em}
+  .cat.active{border-color:var(--accent-2)}
+  .rgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem 12px;margin-top:1.5rem}
+  .rinfo{margin-top:.6rem;padding-top:.6rem}
+  .rinfo h3{font-size:.95rem}
+  .rinfo p{font-size:.72rem;letter-spacing:.06em}
+  .rplay{width:2.4rem;height:2.4rem;left:.6rem;bottom:.6rem}
+  .rsoon b{font-size:1.5rem}
+  .d-grid{margin-top:1.5rem;gap:2rem}
+  .d-media{max-width:16rem;margin-inline:auto}
+  .d-title{font-size:2.75rem}
+  .macros b{font-size:1.05rem}
+  .macros div:not(:nth-child(3n+1)){padding-left:.75rem}
+  .macros span{font-size:.7rem;letter-spacing:.08em}
+  .d-cols{margin-top:2rem;gap:2rem}
+  .d-cols h2{font-size:1.75rem}
+  .ing li,.steps li{font-size:.95rem}
+  .steps li{grid-template-columns:2.25rem 1fr}
+  .steps li::before{font-size:1.35rem}
+  .d-nav b{font-size:1.4rem}
+  .d-nav button{padding:1.25rem 0}
+  .d-nav button+button{padding-left:1rem}
 }
 
-.method-list{list-style:none;counter-reset:step}
-.method-list li{counter-increment:step;display:grid;grid-template-columns:40px 1fr;gap:16px;margin-bottom:26px;font-size:15px;line-height:1.65}
-.method-list li::before{content:counter(step);font-family:var(--f-head);font-weight:900;font-size:18px;color:#fff;background:var(--accent);width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 0 12px rgba(124,58,237,.35)}
-
-@media(max-width:900px){
-  .recipe-body{grid-template-columns:1fr;padding:40px 20px 40px;gap:36px}
-  .ingredients-panel{position:static}
-  .crumb-inner{padding:14px 20px}
-  .recipe-hero{padding:0 20px}
-  .hero-media{max-width:300px}
-  .recipe-nav-pair{flex-direction:column;padding:0 20px;margin-bottom:60px;gap:12px}
-  .next-recipe{flex:1 1 auto;padding:18px 20px}
-  .next-recipe-title{font-size:17px}
-}
-
-@media(max-width:1024px) and (min-width:901px){
-  .recipe-body{grid-template-columns:260px 1fr;gap:36px;padding:48px 32px 90px}
-  .recipe-hero{padding:0 32px}
-}
-
-@media(max-width:480px){
-  .hero-caption{left:20px;bottom:20px;right:20px}
-  .crumb button,.play-btn-overlay{min-height:44px}
-}
-
-footer{background:var(--surface);border-top:1px solid var(--border);padding:48px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:20px}
-.footer-logo{font-family:var(--f-head);font-weight:900;font-size:20px;letter-spacing:.06em;text-transform:uppercase;color:var(--fg)}
-.footer-logo span{color:var(--accent-bright)}
-.footer-links{display:flex;gap:28px;list-style:none;flex-wrap:wrap}
-.footer-links a{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--mid);text-decoration:none}
-.footer-links a:hover{color:var(--accent-bright)}
-.footer-copy{font-size:12px;color:rgba(240,238,255,.2);letter-spacing:.04em}
-.footer-credit{font-size:13px;color:rgba(240,238,255,.3);letter-spacing:.04em;margin-top:4px}
-.footer-credit a{color:rgba(157,92,255,.7);text-decoration:none;font-weight:500}
-.footer-credit a:hover{color:var(--accent-bright)}
-@media(max-width:640px){footer{padding:36px 20px;flex-direction:column;align-items:center;text-align:center}}
-
-/* ── INSTAGRAM SHIMMER (exact copy) ── */
-.ig-shimmer{
-  background:linear-gradient(90deg,rgba(107,107,122,.8) 0%,rgba(107,107,122,.8) 28%,rgba(255,255,255,1) 42%,rgba(195,130,255,1) 50%,rgba(255,255,255,1) 58%,rgba(107,107,122,.8) 72%,rgba(107,107,122,.8) 100%);
-  background-size:300% auto;-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
-  animation:ig-sh 3s ease-in-out infinite;
-  filter:drop-shadow(0 0 4px rgba(157,92,255,.35));
-}
-.ig-shimmer:hover{filter:drop-shadow(0 0 8px rgba(157,92,255,.8))}
-@keyframes ig-sh{0%{background-position:150% center}100%{background-position:-50% center}}
-@supports not(-webkit-background-clip:text){
-  .ig-shimmer{background:none;-webkit-text-fill-color:unset;color:var(--accent-bright)!important;animation:none;filter:none}
-}
-
-/* ── APP BUTTON ── */
-.app-btn{
-  position:relative;overflow:hidden;
-  display:inline-flex;align-items:center;gap:7px;
-  padding:9px 18px;
-  background:var(--accent);color:#fff;
-  font-family:var(--f-head);font-size:14px;font-weight:700;
-  letter-spacing:.1em;text-transform:uppercase;
-  text-decoration:none;border-radius:999px;white-space:nowrap;
-  box-shadow:0 0 14px rgba(124,58,237,.35);
-  transition:background .2s,transform .15s,box-shadow .2s;
-}
-.nav-links a.app-btn{opacity:1;color:#fff;font-family:var(--f-head);font-size:14px;font-weight:700;letter-spacing:.1em}
-.app-btn:hover{background:var(--accent-bright);transform:translateY(-1px);box-shadow:0 0 20px rgba(157,92,255,.5)}
-.app-btn svg{width:16px;height:16px;flex-shrink:0;position:relative;z-index:1}
-.app-btn span{position:relative;z-index:1}
-.app-btn::after{
-  content:'';position:absolute;top:0;left:-60%;
-  width:40%;height:100%;
-  background:rgba(255,255,255,.35);
-  transform:skewX(-20deg);
-  animation:app-shine 2.5s ease-in-out infinite;
-  pointer-events:none;
-}
-@keyframes app-shine{0%{left:-60%}100%{left:130%}}
-.app-btn-m{display:none}
-@media(max-width:768px){
-  .app-btn-m{display:inline-flex;padding:7px 12px;font-size:13px;gap:5px;position:relative;z-index:201}
-  .app-btn-m svg{width:14px;height:14px}
-}
-@media(prefers-reduced-motion:reduce){.app-btn::after{display:none}}
-
-/* TRY APP FORM (pop-up) */
-.appform-overlay{position:fixed;inset:0;z-index:500;background:rgba(5,5,8,.78);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;pointer-events:none;transition:opacity .3s ease}
-.appform-overlay.open{opacity:1;pointer-events:all}
-.appform-box{position:relative;width:100%;max-width:440px;background:var(--surface);border:1px solid rgba(157,92,255,.35);border-radius:.8em;padding:36px 32px 30px;box-shadow:0 0 40px rgba(124,58,237,.18);text-align:center;transform:translateY(16px) scale(.98);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
-.appform-overlay.open .appform-box{transform:none}
-.appform-close{position:absolute;top:12px;right:12px;width:40px;height:40px;border:none;background:none;color:var(--mid);font-size:26px;line-height:1;cursor:pointer;border-radius:50%;transition:color .2s,background .2s}
-.appform-close:hover{color:var(--fg);background:rgba(240,238,255,.06)}
-.appform-label{font-family:var(--f-body);font-size:11px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--accent-bright);margin-bottom:12px}
-.appform-box h2{font-family:var(--f-head);font-weight:900;font-size:30px;text-transform:uppercase;line-height:1;margin-bottom:8px;color:var(--fg)}
-.appform-box h2 em{font-style:italic;color:var(--accent-bright)}
-.appform-intro{font-size:14px;color:var(--mid);line-height:1.6;margin-bottom:18px}
-.appform-form{text-align:left}
-.appform-group{border-bottom:1px solid var(--border);padding:16px 0;display:flex;flex-direction:column;gap:6px}
-.appform-group:first-child{border-top:1px solid var(--border)}
-.appform-group label{font-family:var(--f-body);font-size:10px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--mid)}
-.appform-group:focus-within label{color:var(--accent-bright)}
-.appform-group input{background:transparent;border:none;outline:none;font-family:var(--f-head);font-weight:700;font-size:18px;color:var(--fg);width:100%}
-.appform-group input::placeholder{color:rgba(240,238,255,.18)}
-.appform-submit{margin-top:22px;font-family:var(--f-head);font-weight:700;font-size:17px;letter-spacing:.1em;text-transform:uppercase;color:#fff;border:none;padding:17px 28px;cursor:pointer;width:100%;border-radius:.4em;background:var(--accent);box-shadow:0 0 18px rgba(124,58,237,.4);-webkit-appearance:none;transition:background .2s,transform .15s}
-.appform-submit:hover{background:var(--accent-bright);transform:translateY(-2px)}
-.appform-submit:disabled{opacity:.6;cursor:default;transform:none}
-.appform-error{display:none;margin-top:12px;font-size:13px;color:#ff8a8a;text-align:center}
-.appform-ok{display:none;flex-direction:column;align-items:center;gap:10px;padding:18px 0 6px}
-.appform-ok.show{display:flex}
-.appform-ok-check{font-family:var(--f-head);font-size:52px;font-weight:900;color:var(--accent-bright);line-height:1}
-.appform-ok h3{font-family:var(--f-head);font-weight:900;font-size:24px;text-transform:uppercase;color:var(--fg)}
-.appform-ok p{font-size:14px;color:var(--mid)}
-@media(max-width:480px){.appform-box{padding:32px 22px 24px}.appform-box h2{font-size:26px}.appform-group input{font-size:16px}}
-@media(max-width:340px){.app-btn-m svg{display:none}}
 </style>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 </head>
 <body>
+<header class="site-header scrolled" id="siteHeader">
+  <nav class="site-nav" aria-label="Main">
+    <a href="/" class="logo">
+      <span class="mono">KD</span>
+      <span class="name">Kass Diarra</span>
+    </a>
+    <div class="nav-right">
+      <ul class="nav-links">
+        <li><a href="/#story">Story</a></li>
+        <li><a href="/#coaching">Coaching</a></li>
+        <li><a href="/#results">Results</a></li>
+        <li><a href="/recipe/" class="active" aria-current="page">Nutrition</a></li>
+        <li><a href="/#apply">Apply</a></li>
+      </ul>
+      <a href="#" class="app-pill" onclick="openAppForm(event)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><line x1="11" y1="18" x2="13" y2="18"/></svg><span class="long">Try my App for Free</span><span class="short">Try My App</span></a>
+      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+</header>
 
-<div class="nav-drawer" id="navDrawer">
-  <a href="/" onclick="closeDrawer()">Home</a>
-  <a href="/programme/" onclick="closeDrawer()">Programme</a>
-  <a href="/recipe/" onclick="closeDrawer()">Nutrition</a>
-  <a href="/#train" class="drawer-cta" onclick="closeDrawer(); scrollToForm(event)">Achieve Your Goals</a>
-  <a href="#" onclick="closeDrawer(); openAppForm(event)">Try my App for Free</a>
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <ul>
+    <li><a href="/#story" class="">Story</a></li>
+    <li><a href="/#coaching" class="">Coaching</a></li>
+    <li><a href="/#results" class="">Results</a></li>
+    <li><a href="/recipe/" class=" active">Nutrition</a></li>
+    <li><a href="/#apply" class="accent">Apply Now</a></li>
+  </ul>
 </div>
 
-<nav id="mainNav" class="scrolled">
-  <a href="/" class="nav-logo">Kass <span>Diarra</span></a>
-  <div class="nav-links">
-    <a href="/" class="nav-programme">Home</a>
-    <a href="/programme/" class="nav-programme">Programme</a>
-    <a href="/recipe/" class="active">Nutrition</a>
-    <a href="#" class="app-btn" onclick="openAppForm(event)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><line x1="11" y1="18" x2="13" y2="18"/></svg><span>Try my App for Free</span></a>
-    <a href="/#train" class="nav-cta" onclick="scrollToForm(event)">Achieve Your Goals</a>
-  </div>
-  <a href="#" class="app-btn app-btn-m" onclick="openAppForm(event)" style="margin-left:auto;margin-right:16px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><line x1="11" y1="18" x2="13" y2="18"/></svg><span>Try My App</span></a>
-  <button class="nav-burger" id="burger" onclick="toggleDrawer()" aria-label="Menu"><span></span><span></span><span></span></button>
-</nav>
-
-<!-- ── BROWSE VIEW ── -->
+<main>
 <div id="browseView">
+  <section class="page-top">
+    <div class="r-head">
+      <div>
+        <h1 class="page-title reveal-lines" data-io>
+          <span class="ln"><span>Food goals,</span></span>
+          <span class="ln"><span>made <em>simple.</em></span></span>
+        </h1>
+      </div>
+      <div class="fade-up" data-io data-delay="200">
+        <p class="page-lead">High protein recipes with a full video walkthrough and macros for every one. Pick a category and get cooking.</p>
+        <div class="r-meta">
+          <div><b id="countAll">0</b><span>Recipes</span></div>
+          <div><b>3</b><span>Categories</span></div>
+          <div><b>100%</b><span>Video guided</span></div>
+        </div>
+      </div>
+    </div>
 
-  <section class="page-hero">
-    <p class="section-label">Nutrition</p>
-    <h1>Food Goals Made <em>Simple.</em></h1>
-    <p>Every recipe comes with a full video and macros. Pick a category and get cooking.</p>
+    <div class="cats" id="cats" role="tablist" aria-label="Recipe categories"></div>
+    <div class="rgrid" id="rgrid"></div>
   </section>
 
-  <section class="mealguide-section">
-    <div class="mealguide-box">
-      <p class="section-label">Free Meal Guide</p>
-      <h2>Get your <em>Meal Guide.</em></h2>
-      <p>Tell Kass your goal and he'll send the full Meal Guide straight to your inbox.</p>
-
-      <button type="button" class="mealguide-open" id="mealguideOpen" aria-expanded="false" aria-controls="mealguideForm">
-        Get My Meal Guide
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </button>
-
-      <form class="mealguide-form" id="mealguideForm">
-        <div id="mealguideBody">
-          <div class="form-body">
-            <div class="f-group">
-              <label class="f-label">Full name *</label>
-              <input class="f-input" type="text" id="mgName" placeholder="Full name" autocomplete="given-name" required>
+  <section class="section mg" id="guide">
+    <div class="grid-12">
+      <div class="span-6">
+        <h2 class="h-section big reveal-lines" data-io>
+          <span class="ln"><span>Get your</span></span>
+          <span class="ln"><span>meal <em>guide.</em></span></span>
+        </h2>
+        <p class="apply-p fade-up" data-io>Tell Kass your goal and a few details, and he'll send the full Meal Guide straight to your inbox.</p>
+      </div>
+      <div class="span-6">
+        <div id="mgBody" class="fade-up" data-io>
+          <div class="form">
+            <div class="f-row">
+              <div class="f"><label for="mgName">Full name *</label><input id="mgName" type="text" placeholder="Full name" autocomplete="name"></div>
+              <div class="f"><label for="mgEmail">Email *</label><input id="mgEmail" type="email" placeholder="your@email.com" autocomplete="email"></div>
             </div>
-            <div class="f-group">
-              <label class="f-label">Your goal</label>
-              <select class="f-select f-input" id="mgGoal">
-                <option value="" disabled selected>Select your goal</option>
-                <option>Build Muscle</option>
-                <option>Burn Fat</option>
-                <option>Body Recomp</option>
-              </select>
+            <div class="f"><label for="mgGoal">Your goal</label>
+              <select id="mgGoal"><option value="" disabled selected>Select your goal</option><option>Build Muscle</option><option>Burn Fat</option><option>Body Recomp</option></select>
             </div>
-            <div class="f-group">
-              <label class="f-label" for="mgAge">Age</label>
-              <input class="f-input" type="number" id="mgAge" placeholder="Your age" min="16" max="99" inputmode="numeric">
+            <div class="f-row">
+              <div class="f"><label for="mgAge">Age</label><input id="mgAge" type="number" placeholder="Your age" min="16" max="99" inputmode="numeric"></div>
+              <div class="f"><label for="mgGender">Gender</label>
+                <select id="mgGender"><option value="" disabled selected>Select</option><option>Male</option><option>Female</option></select>
+              </div>
             </div>
-            <div class="f-group">
-              <label class="f-label" for="mgGender">Gender</label>
-              <select class="f-select f-input" id="mgGender">
-                <option value="" disabled selected>Select your gender</option>
-                <option>Male</option>
-                <option>Female</option>
-              </select>
-            </div>
-            <div class="f-group">
-              <label class="f-label" for="mgHeight">Height</label>
-              <select class="f-select f-input" id="mgHeight">
-                <option value="" disabled selected>Select your height</option>
-                <option>Under 5'0"</option>
-                <option>5'1" to 5'5"</option>
-                <option>5'6" to 6'0"</option>
-                <option>6'1" to 6'5"</option>
-                <option>6'6" and over</option>
-              </select>
-            </div>
-            <div class="f-group">
-              <label class="f-label">Email *</label>
-              <input class="f-input" type="email" id="mgEmail" placeholder="your@email.com" autocomplete="email" required>
+            <div class="f"><label for="mgHeight">Height</label>
+              <select id="mgHeight"><option value="" disabled selected>Select your height</option><option>Under 5'0"</option><option>5'1" to 5'5"</option><option>5'6" to 6'0"</option><option>6'1" to 6'5"</option><option>6'6" and over</option></select>
             </div>
           </div>
-          <button type="submit" class="form-submit" id="mealguideBtn">
-            Send Me The Meal Guide
-            <span class="btn-emoji" aria-hidden="true">📩</span>
-          </button>
+          <button class="submit" id="mgBtn" type="button"><span>Send it</span><span class="arr">↗</span></button>
+          <p class="form-note">By submitting you agree to our <a href="/privacy/">privacy policy</a>.</p>
         </div>
-        <div class="mealguide-ok" id="mealguideOk">
-          <div class="mealguide-ok-check">✓</div>
-          <h3>Request received.</h3>
+        <div class="form-ok" id="mgOk">
+          <h3>Request <em>received.</em></h3>
           <p>Kass will send your Meal Guide to your inbox soon.</p>
         </div>
-      </form>
-      <p class="mealguide-done" id="mealguideDone">✓ Request received. Your Meal Guide is on its way.</p>
+      </div>
     </div>
   </section>
-
-  <div class="scroll-nudge">
-    <button class="scroll-nudge-btn" onclick="document.querySelector('.cat-flow-section').scrollIntoView({behavior:'smooth',block:'start'})">
-      <span>Recipes Below</span>
-      <svg class="scroll-nudge-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 4v14M6 12l6 6 6-6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    </button>
-  </div>
-
-  <section class="cat-flow-section">
-    <div class="flow-menu-wrap cat-flow-wrap" id="catFlowWrap"></div>
-  </section>
-
-  <div class="category-results" id="categoryResults">
-    <p class="results-placeholder" id="resultsPlaceholder">Pick a category above to see the recipes.</p>
-    <div class="results-grid" id="resultsGrid"></div>
-  </div>
-
 </div>
 
-<!-- ── DETAIL VIEW ── -->
 <div id="detailView">
-  <div class="crumb">
-    <div class="crumb-inner">
-      <button onclick="showBrowse()">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M19 12H5M12 19l-7-7 7-7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        All Recipes
-      </button>
+  <section class="page-top">
+    <button class="back" id="backBtn" type="button">← All recipes</button>
+    <div class="d-grid">
+      <div class="d-media" id="dMedia">
+        <video id="dVideo" playsinline preload="metadata"></video>
+        <button class="d-play" id="dPlay" type="button" aria-label="Play video"><span><svg viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg></span></button>
+      </div>
+      <div>
+        <p id="dCat" hidden></p>
+        <h1 class="d-title" id="dTitle">Recipe</h1>
+        <div class="macros" id="dMacros"></div>
+        <div class="d-cols">
+          <div><h2>Ingredients</h2><ul class="ing" id="dIng"></ul></div>
+          <div><h2>Method</h2><ol class="steps" id="dSteps"></ol></div>
+        </div>
+      </div>
     </div>
-  </div>
-
-  <section class="recipe-hero">
-    <div class="hero-media" id="heroMedia">
-      <div class="hero-placeholder">Video coming soon</div>
-      <video class="hero-fg" id="heroVideo" playsinline preload="metadata"></video>
-      <div class="hero-overlay"></div>
-      <div class="play-btn-overlay" id="playBtn" onclick="playHeroVideo()">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg>
-      </div>
-      <div class="hero-caption">
-        <h1 id="detailTitle">Recipe Name</h1>
-      </div>
+    <div class="d-nav">
+      <button type="button" id="dPrev"><small>← Previous</small><b id="dPrevT"></b></button>
+      <button type="button" id="dNext"><small>Up next →</small><b id="dNextT"></b></button>
     </div>
   </section>
-
-  <div class="recipe-body">
-    <aside class="ingredients-panel">
-      <h2>Ingredients</h2>
-      <p class="serves-note" id="mServes">Serves 1</p>
-      <ul id="ingredientsList"></ul>
-    </aside>
-    <div class="method-panel">
-      <h2>Method</h2>
-      <ol class="method-list" id="methodList"></ol>
+</div>
+<footer class="apply">
+  <div class="cta-strip">
+    <h2 class="reveal-lines" data-io><span class="ln"><span>Want a plan <em>built for you?</em></span></span></h2>
+    <a class="submit" href="/#apply"><span>Apply now</span><span class="arr">↗</span></a>
+  </div>
+  <div class="foot">
+    <div class="span-6">
+      <p class="sig">Kass <b>Diarra</b></p>
+      <p class="tag">Every rep counts. Every session matters.</p>
+    </div>
+    <nav class="span-3" aria-label="Social">
+      <ul class="socials">
+        <li><a href="https://www.instagram.com/_kassdiarra/" target="_blank" rel="noreferrer noopener">Instagram</a></li>
+        <li><a href="/recipe/">Nutrition</a></li>
+        <li><a href="/privacy/">Privacy</a></li>
+      </ul>
+    </nav>
+    <div class="span-3">
+      <p class="copy">© <span id="yr">2026</span> Kass Diarra.<br>Site by <a href="https://sitesbycharlie.ie" target="_blank" rel="noopener">SitesByCharlie.ie</a></p>
     </div>
   </div>
-
-  <div class="recipe-nav-pair">
-    <button class="next-recipe prev-recipe" id="prevRecipeBtn">
-      <svg width="20" height="20" viewBox="0 0 18 18" fill="none"><path d="M15 9H3M8 4L3 9l5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      <span class="next-recipe-text">
-        <span class="next-recipe-label">Previous</span>
-        <span class="next-recipe-title" id="prevRecipeTitle">Recipe Name</span>
-      </span>
-    </button>
-    <button class="next-recipe" id="nextRecipeBtn">
-      <span class="next-recipe-text">
-        <span class="next-recipe-label">Up Next</span>
-        <span class="next-recipe-title" id="nextRecipeTitle">Recipe Name</span>
-      </span>
-      <svg width="20" height="20" viewBox="0 0 18 18" fill="none"><path d="M3 9h12M10 4l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    </button>
-  </div>
-</div>
-
-<footer>
-  <span class="footer-logo">Kass <span>Diarra</span></span>
-  <ul class="footer-links"><li><a href="https://www.instagram.com/_kassdiarra/" target="_blank" rel="noopener" class="ig-shimmer">Instagram</a></li></ul>
-  <p class="footer-copy">Good food. No guesswork.</p>
-  <p class="footer-credit">Site by <a href="https://sitesbycharlie.ie" target="_blank" rel="noopener">SitesByCharlie.ie</a></p>
 </footer>
 
+</main>
+
+<!-- TRY APP FORM (pop-up) -->
+<div class="appform-overlay" id="appformOverlay" aria-hidden="true">
+  <div class="appform-box" role="dialog" aria-modal="true" aria-labelledby="appformTitle">
+    <button type="button" class="appform-close" id="appformClose" aria-label="Close">&times;</button>
+    <div id="appformBody">
+      <h2 id="appformTitle">Try my<br><em>App for Free.</em></h2>
+      <p class="appform-intro">Leave your name and number and Kass will get you set up.</p>
+      <form class="form" id="appformForm" novalidate>
+        <div class="f"><label for="afName">Full name *</label><input type="text" id="afName" placeholder="Full name" autocomplete="name"></div>
+        <div class="f"><label for="afPhone">Phone number *</label><input type="tel" id="afPhone" placeholder="08X XXX XXXX" autocomplete="tel" inputmode="tel"></div>
+        <button type="submit" class="submit appform-submit" id="appformBtn"><span>Get Free Access</span><span class="arr">↗</span></button>
+        <p class="appform-error" id="appformError">Something went wrong. Please try again.</p>
+        <p class="form-note">By submitting you agree to our <a href="/privacy/">privacy policy</a>.</p>
+      </form>
+    </div>
+    <div class="appform-ok" id="appformOk">
+      <h3>You're in.</h3>
+      <p>Kass will be in touch shortly.</p>
+    </div>
+  </div>
+</div>
+
 <script>
+/* Adaptive grid scale-up above 1920px */
 (function(){
+  var FONT_BASE=16,BASE_W=1920,COEF=.6666;
+  function apply(){
+    var w=innerWidth,red=((BASE_W-w)/BASE_W)*100*COEF,size=FONT_BASE-(FONT_BASE*red)/100;
+    if(size>FONT_BASE)document.documentElement.style.fontSize=size+"px";
+    else document.documentElement.style.removeProperty("font-size");
+  }
+  apply();addEventListener("resize",apply);
+})();
+</script>
 
-/* NAV */
-const nav=document.getElementById('mainNav');
-window.addEventListener('scroll',()=>{nav.classList.toggle('scrolled',window.scrollY>40)},{passive:true});
-const burger=document.getElementById('burger');
-const drawer=document.getElementById('navDrawer');
-let navOpen=false;
-window.toggleDrawer=function(){navOpen=!navOpen;burger.classList.toggle('open',navOpen);drawer.classList.toggle('open',navOpen);document.body.style.overflow=navOpen?'hidden':''};
-window.closeDrawer=function(){navOpen=false;burger.classList.remove('open');drawer.classList.remove('open');document.body.style.overflow=''};
+<script type="importmap">
+{ "imports": { "lenis": "https://cdn.jsdelivr.net/npm/lenis@1.3.19/dist/lenis.mjs" } }
+</script>
 
-/* ══════════════════════════════════════════════
-   RECIPE DATA — this is the only thing you edit
-   to add a recipe. Drop the IG video into
-   /videos/recipes/ and reference the filename below.
-   ══════════════════════════════════════════════ */
+<script type="module">
+
+const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const isTouch = matchMedia("(hover: none), (max-width: 768px)").matches;
+
+/* ── Lenis (falls back to native scroll if the CDN fails) ── */
+let lenis;
+try {
+  const { default: Lenis } = await import("lenis");
+  lenis = new Lenis({ smoothWheel: true });
+  (function raf(t){ lenis.raf(t); requestAnimationFrame(raf); })(0);
+} catch(e) {
+  const root = document.documentElement;
+  lenis = {
+    stop(){ root.style.overflow = "hidden"; }, start(){ root.style.overflow = ""; },
+    scrollTo(el, o = {}){ const y = typeof el === "number" ? el : el.getBoundingClientRect().top + scrollY; scrollTo({ top:y, behavior:o.immediate ? "auto" : "smooth" }); },
+    on(_, fn){ addEventListener("scroll", () => fn({ scroll: scrollY }), { passive:true }); }
+  };
+}
+window.lenis = lenis;
+
+/* ── Spring (tension/friction, mass 1) ── */
+function makeSpring(value, tension, friction, onUpdate){
+  let x = value, v = 0, target = value, running = false, last = 0;
+  function step(t){
+    const dt = Math.min(0.064, (t - last) / 1000 || 0.016); last = t;
+    const sub = 4, h = dt / sub;
+    for(let i=0;i<sub;i++){ const a = -tension*(x-target) - friction*v; v += a*h; x += v*h; }
+    onUpdate(x);
+    if(Math.abs(v) < 0.001 && Math.abs(x-target) < 0.001){ x = target; onUpdate(x); running = false; return; }
+    requestAnimationFrame(step);
+  }
+  return { set(t){ target = t; if(!running){ running = true; last = performance.now(); requestAnimationFrame(step);} } };
+}
+
+/* ── In-view reveals ── */
+const io = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if(!e.isIntersecting) return;
+    const d = +e.target.dataset.delay || 0;
+    setTimeout(() => e.target.classList.add("go"), d);
+    io.unobserve(e.target);
+  });
+}, { threshold: 0 });
+const observeReveals = root => root.querySelectorAll("[data-io]").forEach(el => io.observe(el));
+observeReveals(document);
+window.observeReveals = observeReveals;
+
+/* ── Mobile menu + in-page anchors ── */
+const burger = document.getElementById("burger"), menu = document.getElementById("mobileMenu");
+const menuLinks = [...menu.querySelectorAll("a")];
+function setMenu(open){
+  burger.classList.toggle("open", open); menu.classList.toggle("open", open);
+  burger.setAttribute("aria-expanded", open); menu.setAttribute("aria-hidden", !open);
+  menuLinks.forEach((a,i) => a.style.transitionDelay = open ? (120 + i*60) + "ms" : "0ms");
+  open ? lenis.stop() : lenis.start();
+}
+burger.addEventListener("click", () => setMenu(!burger.classList.contains("open")));
+menuLinks.forEach(a => a.addEventListener("click", () => setMenu(false)));
+document.querySelectorAll('a[href^="#"][data-scroll]').forEach(a => a.addEventListener("click", e => {
+  const target = document.querySelector(a.getAttribute("href"));
+  if(!target) return;
+  e.preventDefault(); lenis.scrollTo(target, { offset: -40 });
+}));
+
+/* ── Mobile/tablet carousels: dots + active state ── */
+window.initCarousels = root => root.querySelectorAll("[data-carousel]").forEach(track => {
+  if(track._dots) track._dots.remove();
+  const items = [...track.children];
+  const dots = document.createElement("div"); dots.className = "cdots";
+  dots.innerHTML = items.map((_, i) => `<button type="button" aria-label="Go to slide ${i+1}"></button>`).join("");
+  track.after(dots); track._dots = dots;
+  const btns = [...dots.children];
+  const update = () => {
+    const x = track.scrollLeft, maxX = track.scrollWidth - track.clientWidth;
+    let idx = maxX > 0 && x >= maxX - 4 ? items.length - 1 : Math.round(x / ((items[0] && items[0].offsetWidth || 1) + 16));
+    btns.forEach((b, i) => b.classList.toggle("on", i === idx));
+  };
+  btns.forEach((b, i) => b.addEventListener("click", () => track.scrollTo({ left: items[i].offsetLeft - items[0].offsetLeft, behavior: "smooth" })));
+  track.addEventListener("scroll", update, { passive: true }); update();
+});
+initCarousels(document);
+
+const yr = document.getElementById("yr"); if(yr) yr.textContent = new Date().getFullYear();
+
+/* ── Try App form (Formspree) ── */
+const APP_FORM_ID = "xbggbkjn";
+const ov = document.getElementById("appformOverlay"); let lastFocus = null;
+window.openAppForm = e => {
+  if(e) e.preventDefault();
+  lastFocus = document.activeElement; ov.classList.add("open"); ov.setAttribute("aria-hidden","false"); lenis.stop();
+  setTimeout(() => { const n = document.getElementById("afName"); if(n && document.getElementById("appformBody").style.display !== "none") n.focus(); }, 250);
+  if(window.gtag) gtag("event","app_form_open");
+};
+function closeAppForm(){ ov.classList.remove("open"); ov.setAttribute("aria-hidden","true"); lenis.start(); lastFocus && lastFocus.focus && lastFocus.focus(); }
+document.getElementById("appformClose").addEventListener("click", closeAppForm);
+ov.addEventListener("click", e => { if(e.target === ov) closeAppForm(); });
+addEventListener("keydown", e => { if(e.key === "Escape" && ov.classList.contains("open")) closeAppForm(); });
+document.getElementById("appformForm").addEventListener("submit", e => {
+  e.preventDefault();
+  const name = document.getElementById("afName").value.trim(), phone = document.getElementById("afPhone").value.trim();
+  const err = document.getElementById("appformError"); err.style.display = "none";
+  if(!name) return document.getElementById("afName").focus();
+  if(phone.replace(/[^0-9]/g,"").length < 7) return document.getElementById("afPhone").focus();
+  const btn = document.getElementById("appformBtn"); btn.firstChild.textContent = "Sending..."; btn.disabled = true;
+  fetch("https://formspree.io/f/" + APP_FORM_ID, {
+    method:"POST", headers:{"Content-Type":"application/json","Accept":"application/json"},
+    body: JSON.stringify({ "Full name":name, "Phone":phone, "Requested":"Free App Trial", "Page":location.pathname })
+  }).then(r => {
+    if(!r.ok) throw 0;
+    document.getElementById("appformBody").style.display = "none"; document.getElementById("appformOk").classList.add("show");
+    if(window.gtag) gtag("event","app_form_submit");
+  }).catch(() => { btn.firstChild.textContent = "Get Free Access"; btn.disabled = false; err.style.display = "block"; });
+});
+
+/* ── Reusable Formspree helper for page forms ── */
+window.sendForm = async (id, data) => {
+  const r = await fetch("https://formspree.io/f/" + id, {
+    method:"POST", headers:{"Content-Type":"application/json","Accept":"application/json"}, body: JSON.stringify(data)
+  });
+  if(!r.ok) throw new Error("send failed");
+};
+
 const recipes = [
   {
     slug: 'low-carb-1',
@@ -969,372 +1152,113 @@ const recipes = [
   }
 ];
 
-/* RENDER 3 COLUMNS */
 const CATS = [
-  { key:'low', label:'Low Carb' },
-  { key:'high', label:'High Carb' },
-  { key:'craving', label:'Craving Cutters' }
+  { key:"low", label:"Low Carb" },
+  { key:"high", label:"High Carb" },
+  { key:"craving", label:"Craving Cutters" }
 ];
+/* Only recipes with real content are shown */
+const ready = recipes.filter(r => r.title !== "Recipe Name");
+document.getElementById("countAll").textContent = String(ready.length).padStart(2,"0");
 
-/* Only recipes with real content are shown — placeholders stay hidden
-   until filled in, so the page never shows empty "coming soon" cards. */
-const readyRecipes = recipes.filter(r => r.title !== 'Recipe Name');
+const catsEl = document.getElementById("cats"), grid = document.getElementById("rgrid");
+catsEl.innerHTML = CATS.map((c,i) => {
+  const n = ready.filter(r => r.cat === c.key).length;
+  return `<button class="cat" role="tab" data-cat="${c.key}"><span class="i">0${i+1}</span><span class="nm">${c.label}</span><span class="ct">${n} recipe${n===1?"":"s"}</span></button>`;
+}).join("");
 
-function cardHTML(r){
-  const posterAttr = r.poster ? ` poster="${r.poster}"` : '';
-  return `
-    <div class="recipe-card" data-slug="${r.slug}">
-      <div class="recipe-thumb">
-        <span class="cat-tag">${r.catLabel}</span>
-        <video muted playsinline preload="metadata"${posterAttr} src="${r.video}#t=0.5" onerror="this.closest('.recipe-thumb').classList.add('no-video')"></video>
-        <div class="thumb-placeholder">Video coming soon</div>
-        <div class="play-badge"><svg width="42" height="42" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg></div>
-      </div>
-      <div class="recipe-info">
-        <h3>${r.title}</h3>
-      </div>
-    </div>`;
-}
-
-function moreComingSoonHTML(){
-  return `
-    <div class="coming-soon-card">
-      <div class="coming-soon-icon">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5"/><path d="M12 7v5l3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </div>
-      <p>More recipes<br>coming soon</p>
-    </div>`;
-}
-
-/* CATEGORY FLOWING MENU */
+const PLAY = '<svg viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg>';
 let activeCat = null;
-
-function catFlowItemHTML(c){
-  const parts = Array.from({length:8}).map(()=>`
-    <div class="flow-marquee-part">
-      <span>${c.label}</span>
-    </div>
-  `).join('');
-  return `
-    <div class="flow-item" data-cat="${c.key}">
-      <a class="flow-item-link" href="#">${c.label}</a>
-      <div class="flow-marquee">
-        <div class="flow-marquee-inner-wrap">
-          <div class="flow-marquee-inner">${parts}</div>
-        </div>
-      </div>
-    </div>`;
+function selectCat(key, scroll){
+  if(key === activeCat) return; activeCat = key;
+  catsEl.querySelectorAll(".cat").forEach(b => { const on = b.dataset.cat === key; b.classList.toggle("active", on); b.setAttribute("aria-selected", on); });
+  grid.classList.remove("show");
+  setTimeout(() => {
+    const items = ready.filter(r => r.cat === key);
+    grid.innerHTML = items.map(r => `
+      <button class="rcard" type="button" data-slug="${r.slug}">
+        <div class="rthumb">${r.poster ? `<img src="${r.poster}" alt="" loading="lazy" decoding="async">` : `<video muted playsinline preload="metadata" src="${r.video}#t=0.5"></video>`}<span class="rplay">${PLAY}</span></div>
+        <div class="rinfo"><h3>${r.title}</h3><p><b>${r.protein.split(" ")[0]}</b> protein · ${r.time}</p></div>
+      </button>`).join("") + `<div class="rsoon"><b>More</b><span>recipes coming soon</span></div>`;
+    grid.querySelectorAll(".rcard").forEach(c => c.addEventListener("click", () => showDetail(c.dataset.slug)));
+    requestAnimationFrame(() => requestAnimationFrame(() => grid.classList.add("show")));
+    if(scroll) lenis.scrollTo(catsEl, { offset: -110 });
+  }, 160);
 }
+catsEl.querySelectorAll(".cat").forEach(b => b.addEventListener("click", () => selectCat(b.dataset.cat, false)));
+selectCat("low", false);
 
-function renderCatFlowMenu(){
-  const wrap = document.getElementById('catFlowWrap');
-  wrap.innerHTML = CATS.map(catFlowItemHTML).join('');
-  wrap.querySelectorAll('.flow-item').forEach(item=>{
-    const key = item.dataset.cat;
-    item.querySelector('.flow-item-link').addEventListener('click', e=>{
-      e.preventDefault();
-      selectCategory(key);
-    });
-    initFlowItem(item);
-  });
-}
+/* ── Detail view ── */
+const browse = document.getElementById("browseView"), detail = document.getElementById("detailView");
+const vid = document.getElementById("dVideo"), media = document.getElementById("dMedia");
+const CHECK = '<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>';
+const li = t => `<li><span class="box">${CHECK}</span><span class="t">${t}</span></li>`;
 
-function selectCategory(key){
-  const resultsSection = document.getElementById('categoryResults');
+window.showDetail = function(slug, push = true){
+  const r = recipes.find(x => x.slug === slug); if(!r) return;
+  document.getElementById("dCat").textContent = r.catLabel;
+  document.getElementById("dTitle").textContent = r.title;
+  const m = [["Time", r.time], ["Protein", r.protein], ["Serves", r.serves.replace(/^Serves\s*/i,"")]];
+  if(r.kcal && !/^-+$/.test(r.kcal)) m.push(["Calories", r.kcal]);
+  if(r.carbs && !/^-+g?$/.test(r.carbs)) m.push(["Carbs", r.carbs]);
+  if(r.fat && !/^-+g?$/.test(r.fat)) m.push(["Fat", r.fat]);
+  document.getElementById("dMacros").innerHTML = m.map(([k,v]) => `<div><b>${v}</b><span>${k}</span></div>`).join("");
+  const ing = document.getElementById("dIng");
+  ing.innerHTML = r.ingredientGroups
+    ? r.ingredientGroups.map(g => `<li class="grp">${g.label}</li>` + g.items.map(li).join("")).join("")
+    : r.ingredients.map(li).join("");
+  ing.querySelectorAll("li:not(.grp)").forEach(el => el.addEventListener("click", () => el.classList.toggle("done")));
+  document.getElementById("dSteps").innerHTML = r.method.map(s => `<li>${s}</li>`).join("");
 
-  if(key === activeCat){
-    resultsSection.scrollIntoView({behavior:'smooth', block:'nearest'});
-    return;
-  }
-  activeCat = key;
+  vid.pause(); vid.removeAttribute("controls"); media.classList.remove("playing");
+  if(r.poster) vid.poster = r.poster; else vid.removeAttribute("poster");
+  vid.src = r.video;
 
-  document.querySelectorAll('#catFlowWrap .flow-item').forEach(item=>{
-    item.classList.toggle('active', item.dataset.cat === key);
-  });
+  const i = ready.findIndex(x => x.slug === slug);
+  const next = ready[(i + 1) % ready.length], prev = ready[(i - 1 + ready.length) % ready.length];
+  document.getElementById("dNextT").textContent = next.title;
+  document.getElementById("dPrevT").textContent = prev.title;
+  document.getElementById("dNext").onclick = () => showDetail(next.slug);
+  document.getElementById("dPrev").onclick = () => showDetail(prev.slug);
 
-  const grid = document.getElementById('resultsGrid');
-  const placeholder = document.getElementById('resultsPlaceholder');
-  grid.classList.remove('show');
-
-  setTimeout(()=>{
-    const items = readyRecipes.filter(r => r.cat === key);
-    grid.innerHTML = items.map(cardHTML).join('') + moreComingSoonHTML();
-    grid.querySelectorAll('.recipe-card').forEach(card=>{
-      card.addEventListener('click', ()=> showDetail(card.dataset.slug));
-    });
-    if(items.length === 0){
-      placeholder.textContent = 'No recipes in this category yet — check back soon.';
-      placeholder.style.display = '';
-    } else {
-      placeholder.style.display = 'none';
-    }
-    requestAnimationFrame(()=>{
-      requestAnimationFrame(()=> grid.classList.add('show'));
-    });
-    resultsSection.scrollIntoView({behavior:'smooth', block:'nearest'});
-  }, 180);
-}
-
-renderCatFlowMenu();
-
-/* DETAIL VIEW */
-const browseView = document.getElementById('browseView');
-const detailView = document.getElementById('detailView');
-const heroVideo = document.getElementById('heroVideo');
-const playBtn = document.getElementById('playBtn');
-
-window.showDetail = function(slug){
-  const r = recipes.find(x=>x.slug===slug);
-  if(!r) return;
-
-  document.getElementById('detailTitle').textContent = r.title;
-  document.getElementById('mServes').textContent = r.serves;
-  const ingredientsEl = document.getElementById('ingredientsList');
-  if(r.ingredientGroups){
-    ingredientsEl.innerHTML = r.ingredientGroups.map(g => `
-      <li class="ingredient-group-label">${g.label}</li>
-      ${g.items.map(i=>`<li><input type="checkbox"> ${i}</li>`).join('')}
-    `).join('');
-  } else {
-    ingredientsEl.innerHTML = r.ingredients.map(i=>`<li><input type="checkbox"> ${i}</li>`).join('');
-  }
-  document.getElementById('methodList').innerHTML = r.method.map(s=>`<li>${s}</li>`).join('');
-
-  const heroMedia = document.getElementById('heroMedia');
-  heroMedia.classList.remove('no-video');
-  heroMedia.classList.remove('playing');
-  heroVideo.pause();
-  heroVideo.removeAttribute('controls');
-  heroVideo.onerror = function(){ heroMedia.classList.add('no-video'); };
-  if(r.poster){ heroVideo.poster = r.poster; }
-  else { heroVideo.removeAttribute('poster'); }
-  heroVideo.src = r.video;
-  heroVideo.load();
-  playBtn.classList.remove('hidden');
-
-  const currentIndex = readyRecipes.findIndex(x=>x.slug===slug);
-  const next = readyRecipes[(currentIndex + 1) % readyRecipes.length];
-  const prev = readyRecipes[(currentIndex - 1 + readyRecipes.length) % readyRecipes.length];
-  document.getElementById('nextRecipeTitle').textContent = next.title;
-  document.getElementById('nextRecipeBtn').onclick = function(){ showDetail(next.slug); };
-  document.getElementById('prevRecipeTitle').textContent = prev.title;
-  document.getElementById('prevRecipeBtn').onclick = function(){ showDetail(prev.slug); };
-
-  browseView.classList.add('hide');
-  detailView.classList.add('show');
-  window.scrollTo({top:0, behavior:'instant'});
-  try { history.pushState({slug}, '', '#'+slug); } catch(e) {}
+  browse.classList.add("hide"); detail.classList.add("show");
+  lenis.scrollTo(0, { immediate: true });
+  if(push){ try { history.pushState({ slug }, "", "#" + slug); } catch(e){} }
 };
-
-window.showBrowse = function(){
-  heroVideo.pause();
-  browseView.classList.remove('hide');
-  detailView.classList.remove('show');
-  window.scrollTo({top:0, behavior:'instant'});
-  try { history.pushState({}, '', '/recipe/'); } catch(e) {}
+window.showBrowse = function(push = true){
+  vid.pause();
+  browse.classList.remove("hide"); detail.classList.remove("show");
+  lenis.scrollTo(0, { immediate: true });
+  if(push){ try { history.pushState({}, "", location.pathname + location.search); } catch(e){} }
 };
+document.getElementById("backBtn").addEventListener("click", () => showBrowse());
+document.getElementById("dPlay").addEventListener("click", () => { vid.controls = true; vid.play().catch(()=>{}); });
+vid.addEventListener("play", () => media.classList.add("playing"));
+vid.addEventListener("pause", () => { if(!vid.controls) media.classList.remove("playing"); });
 
-/* FLOWING MENU — "More To Try" list on the detail page */
-/* Shared flowing-menu hover mechanics — used by the category flow menu below */
-function initFlowItem(item){
-  if(!window.gsap) return;
-  const marquee = item.querySelector('.flow-marquee');
-  const inner = item.querySelector('.flow-marquee-inner');
-  const firstPart = inner.querySelector('.flow-marquee-part');
-  const link = item.querySelector('.flow-item-link');
-  let anim = null;
-
-  function startScroll(){
-    if(!firstPart) return;
-    const w = firstPart.offsetWidth;
-    if(w === 0) return;
-    if(anim) anim.kill();
-    anim = gsap.to(inner, { x: -w, duration: 14, ease: 'none', repeat: -1 });
-  }
-  setTimeout(startScroll, 50);
-
-  function edgeFor(ev){
-    const rect = item.getBoundingClientRect();
-    const y = ev.clientY - rect.top;
-    return y < rect.height / 2 ? 'top' : 'bottom';
-  }
-
-  function reveal(edge){
-    gsap.timeline({defaults:{duration:.6,ease:'expo.out'}})
-      .set(marquee, { y: edge==='top' ? '-101%' : '101%' }, 0)
-      .to(marquee, { y: '0%' }, 0);
-  }
-  function hide(edge){
-    gsap.timeline({defaults:{duration:.6,ease:'expo.out'}})
-      .to(marquee, { y: edge==='top' ? '-101%' : '101%' }, 0);
-  }
-
-  item.addEventListener('mouseenter', ev => reveal(edgeFor(ev)));
-  item.addEventListener('mouseleave', ev => hide(edgeFor(ev)));
-
-  /* Keyboard users get the same reveal on focus, since they can't hover */
-  link.addEventListener('focus', () => { reveal('top'); item.classList.add('kb-glow'); });
-  link.addEventListener('blur', () => { hide('top'); item.classList.remove('kb-glow'); });
-}
-
-window.playHeroVideo = function(){
-  heroVideo.controls = true;
-  heroVideo.play();
-  playBtn.classList.add('hidden');
-  document.getElementById('heroMedia').classList.add('playing');
+const fromHash = () => {
+  const h = location.hash.slice(1);
+  if(h && recipes.some(r => r.slug === h)) showDetail(h, false); else showBrowse(false);
 };
+addEventListener("popstate", fromHash);
+if(location.hash) fromHash();
 
-heroVideo.addEventListener('pause', ()=>{
-  document.getElementById('heroMedia').classList.remove('playing');
-});
-heroVideo.addEventListener('play', ()=>{
-  document.getElementById('heroMedia').classList.add('playing');
-});
-heroVideo.addEventListener('ended', ()=>{
-  document.getElementById('heroMedia').classList.remove('playing');
-});
-
-/* Deep-link support: /recipe/#slug loads straight into a recipe */
-window.addEventListener('popstate', ()=>{
-  const hash = location.hash.replace('#','');
-  if(hash && recipes.some(r=>r.slug===hash)) showDetail(hash);
-  else showBrowse();
-});
-(function initFromHash(){
-  const hash = location.hash.replace('#','');
-  if(hash && recipes.some(r=>r.slug===hash)) showDetail(hash);
-})();
-
-/* MEAL GUIDE SIGNUP — Formspree emails Kass, he sends the guide manually */
-document.getElementById('mealguideOpen').addEventListener('click', function(){
-  this.classList.add('hidden');
-  this.setAttribute('aria-expanded','true');
-  document.getElementById('mealguideForm').classList.add('open');
-  setTimeout(()=>document.getElementById('mgName').focus({preventScroll:true}), 350);
-});
-document.getElementById('mealguideForm').addEventListener('submit', function(e){
-  e.preventDefault();
-  const name = document.getElementById('mgName').value.trim();
-  const goal = document.getElementById('mgGoal').value;
-  const email = document.getElementById('mgEmail').value.trim();
-  const age = document.getElementById('mgAge').value.trim();
-  const gender = document.getElementById('mgGender').value;
-  const height = document.getElementById('mgHeight').value;
-  if(!name || !email) return;
-
-  const btn = document.getElementById('mealguideBtn');
-  const originalHTML = btn.innerHTML;
-  btn.textContent = 'Sending…';
-  btn.disabled = true;
-
-  fetch('https://formspree.io/f/xwlkrabo', {
-    method: 'POST',
-    headers: {'Content-Type':'application/json','Accept':'application/json'},
-    body: JSON.stringify({ 'Full name': name, 'Goal': goal, 'Age': age, 'Gender': gender, 'Height': height, 'Email': email, 'Requested': 'Meal Guide' })
-  })
-  .then(res=>{
-    if(res.ok){
-      document.getElementById('mealguideBody').style.display='none';
-      document.getElementById('mealguideOk').classList.add('show');
-      setTimeout(()=>{
-        document.getElementById('mealguideForm').classList.remove('open');
-        document.getElementById('mealguideDone').classList.add('show');
-      }, 2500);
-    } else {
-      btn.innerHTML = originalHTML;
-      btn.disabled = false;
-    }
-  })
-  .catch(()=>{
-    btn.innerHTML = originalHTML;
-    btn.disabled = false;
-  });
-});
-
-})();
-</script>
-
-<!-- TRY APP FORM (pop-up) -->
-<div class="appform-overlay" id="appformOverlay" aria-hidden="true">
-  <div class="appform-box" role="dialog" aria-modal="true" aria-labelledby="appformTitle">
-    <button type="button" class="appform-close" id="appformClose" aria-label="Close">&times;</button>
-    <div id="appformBody">
-      <p class="appform-label">Free Access</p>
-      <h2 id="appformTitle">Try my <em>App for Free.</em></h2>
-      <p class="appform-intro">Leave your name and number and Kass will get you set up.</p>
-      <form class="appform-form" id="appformForm" novalidate>
-        <div class="appform-group">
-          <label for="afName">Full name *</label>
-          <input type="text" id="afName" placeholder="Full name" autocomplete="name" required>
-        </div>
-        <div class="appform-group">
-          <label for="afPhone">Phone number *</label>
-          <input type="tel" id="afPhone" placeholder="08X XXX XXXX" autocomplete="tel" inputmode="tel" required>
-        </div>
-        <button type="submit" class="appform-submit" id="appformBtn">Get Free Access</button>
-        <p class="appform-error" id="appformError">Something went wrong. Please try again.</p>
-      </form>
-    </div>
-    <div class="appform-ok" id="appformOk">
-      <div class="appform-ok-check">&#10003;</div>
-      <h3>You're in.</h3>
-      <p>Kass will be in touch shortly.</p>
-    </div>
-  </div>
-</div>
-<script>
-(function(){
-  /* Formspree form for "Try my App for Free". Replace with the new form ID. */
-  var APP_FORM_ID = 'xbggbkjn';
-  var overlay = document.getElementById('appformOverlay');
-  var lastFocus = null;
-  window.openAppForm = function(e){
-    if(e) e.preventDefault();
-    lastFocus = document.activeElement;
-    overlay.classList.add('open');
-    overlay.setAttribute('aria-hidden','false');
-    document.body.style.overflow = 'hidden';
-    setTimeout(function(){ var n=document.getElementById('afName'); if(n && document.getElementById('appformBody').style.display!=='none') n.focus(); }, 250);
-    if(window.gtag) gtag('event','app_form_open');
-  };
-  function closeAppForm(){
-    overlay.classList.remove('open');
-    overlay.setAttribute('aria-hidden','true');
-    document.body.style.overflow = '';
-    if(lastFocus && lastFocus.focus) lastFocus.focus();
-  }
-  document.getElementById('appformClose').addEventListener('click', closeAppForm);
-  overlay.addEventListener('click', function(e){ if(e.target === overlay) closeAppForm(); });
-  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && overlay.classList.contains('open')) closeAppForm(); });
-
-  document.getElementById('appformForm').addEventListener('submit', function(e){
-    e.preventDefault();
-    var name = document.getElementById('afName').value.trim();
-    var phone = document.getElementById('afPhone').value.trim();
-    var err = document.getElementById('appformError');
-    err.style.display = 'none';
-    if(!name){ document.getElementById('afName').focus(); return; }
-    if(phone.replace(/[^0-9]/g,'').length < 7){ document.getElementById('afPhone').focus(); return; }
-    var btn = document.getElementById('appformBtn');
-    btn.textContent = 'Sending...';
-    btn.disabled = true;
-    fetch('https://formspree.io/f/' + APP_FORM_ID, {
-      method:'POST',
-      headers:{'Content-Type':'application/json','Accept':'application/json'},
-      body: JSON.stringify({ 'Full name': name, 'Phone': phone, 'Requested': 'Free App Trial', 'Page': location.pathname })
-    }).then(function(res){
-      if(res.ok){
-        document.getElementById('appformBody').style.display = 'none';
-        document.getElementById('appformOk').classList.add('show');
-        if(window.gtag) gtag('event','app_form_submit');
-      } else { throw new Error(); }
-    }).catch(function(){
-      btn.textContent = 'Get Free Access';
-      btn.disabled = false;
-      err.style.display = 'block';
+/* ── Meal guide (Formspree) ── */
+document.getElementById("mgBtn").addEventListener("click", async () => {
+  const $ = id => document.getElementById(id);
+  ["mgName","mgEmail"].forEach(id => $(id).closest(".f").classList.remove("err"));
+  for(const id of ["mgName","mgEmail"]){ if(!$(id).value.trim()){ $(id).closest(".f").classList.add("err"); $(id).focus(); return; } }
+  const btn = $("mgBtn"); btn.firstChild.textContent = "Sending..."; btn.disabled = true;
+  try {
+    await sendForm("xwlkrabo", {
+      "Full name": $("mgName").value.trim(), "Goal": $("mgGoal").value, "Age": $("mgAge").value.trim(),
+      "Gender": $("mgGender").value, "Height": $("mgHeight").value, "Email": $("mgEmail").value.trim(), "Requested": "Meal Guide"
     });
-  });
-})();
+    $("mgBody").style.display = "none"; $("mgOk").classList.add("show");
+    if(window.gtag) gtag("event","meal_guide_submit");
+  } catch(e){ btn.firstChild.textContent = "Try again"; btn.disabled = false; }
+});
+
 </script>
 </body>
 </html>
