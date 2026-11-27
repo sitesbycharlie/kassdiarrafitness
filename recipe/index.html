@@ -982,12 +982,22 @@ const recipes = [
   {
     slug: 'low-carb-4',
     cat: 'low', catLabel: 'Low Carb',
-    title: 'Recipe Name',
+    title: 'Carnivore Pizza',
     video: '/videos/recipes/low-carb-4.mp4',
-    time: '-- min', kcal: '---', protein: '--g', carbs: '--g', fat: '--g',
-    serves: 'Serves --',
-    ingredients: ['Ingredient one', 'Ingredient two', 'Ingredient three'],
-    method: ['Step one.', 'Step two.', 'Step three.']
+    poster: '/images/recipes/low-carb-4-thumb.jpg',
+    time: '20 min', kcal: '---', protein: '80g', carbs: '--g', fat: '--g',
+    serves: '1 serving',
+    ingredientGroups: [
+      { label: 'Base', items: ['275g turkey breast mince', '4 eggs', '2 tbsp plain flour', 'Spices, to taste'] },
+      { label: 'Topping', items: ['Tomato sauce', 'Grated cheese'] }
+    ],
+    method: [
+      'Add the 4 eggs, 275g turkey mince, 2 tbsp flour and spices to the pan.',
+      'Mix well and spread into an even layer.',
+      'Cover and cook until the base is set.',
+      'Flip, then top with tomato sauce and cheese.',
+      'Cover again until the cheese melts, then slice and serve.'
+    ]
   },
   {
     slug: 'low-carb-5',
@@ -1023,12 +1033,23 @@ const recipes = [
   {
     slug: 'high-carb-2',
     cat: 'high', catLabel: 'High Carb',
-    title: 'Recipe Name',
+    title: 'Spicy Big Mac Quesadillas',
     video: '/videos/recipes/high-carb-2.mp4',
-    time: '-- min', kcal: '---', protein: '--g', carbs: '--g', fat: '--g',
-    serves: 'Serves --',
-    ingredients: ['Ingredient one', 'Ingredient two', 'Ingredient three'],
-    method: ['Step one.', 'Step two.', 'Step three.']
+    poster: '/images/recipes/high-carb-2-thumb.jpg',
+    time: '25 min', kcal: '---', protein: '72g (whole batch)', carbs: '--g', fat: '--g',
+    serves: 'Makes 4 quesadillas',
+    ingredientGroups: [
+      { label: 'Filling', items: ['700g diced chicken breast', 'Spices, to taste'] },
+      { label: 'Big Mac Sauce', items: ['250g Greek yogurt', '1 tbsp tartare sauce', '1 tbsp hot sauce', '1 tbsp mustard', '1 tbsp Worcestershire sauce'] },
+      { label: 'To Assemble', items: ['200g grated cheese', '4 high-protein tortilla wraps'] }
+    ],
+    method: [
+      'Season the chicken with the spices, then fry it covered until cooked through.',
+      'Mix the yogurt, tartare sauce, hot sauce, mustard and Worcestershire sauce to make the Big Mac sauce.',
+      'Stir the sauce and 200g of cheese through the chicken.',
+      'Spread the filling over each wrap and fold in half.',
+      'Fry until golden and crispy on both sides.'
+    ]
   },
   {
     slug: 'high-carb-3',
@@ -1180,7 +1201,10 @@ function selectCat(key, scroll){
       <button class="rcard" type="button" data-slug="${r.slug}">
         <div class="rthumb">${r.poster ? `<img src="${r.poster}" alt="" loading="lazy" decoding="async">` : `<video muted playsinline preload="metadata" src="${r.video}#t=0.5"></video>`}<span class="rplay">${PLAY}</span></div>
         <div class="rinfo"><h3>${r.title}</h3><p><b>${r.protein.split(" ")[0]}</b> protein · ${r.time}</p></div>
-      </button>`).join("") + `<div class="rsoon"><b>More</b><span>recipes coming soon</span></div>`;
+      </button>`).join("");
+    /* Only show the "More recipes" card when it fills a gap in the last row */
+    const cols = getComputedStyle(grid).gridTemplateColumns.split(" ").filter(Boolean).length || 1;
+    if(items.length % cols !== 0) grid.insertAdjacentHTML("beforeend", `<div class="rsoon"><b>More</b><span>recipes coming soon</span></div>`);
     grid.querySelectorAll(".rcard").forEach(c => c.addEventListener("click", () => showDetail(c.dataset.slug)));
     requestAnimationFrame(() => requestAnimationFrame(() => grid.classList.add("show")));
     if(scroll) lenis.scrollTo(catsEl, { offset: -110 });
