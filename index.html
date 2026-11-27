@@ -264,6 +264,13 @@ main{position:relative;width:100%;overflow-x:hidden}
 .portrait .liquid.go{opacity:1;transform:none;transition:opacity .64s var(--expo),transform .64s var(--expo)}
 .portrait .sound{margin-top:.75rem;font-size:.75rem;text-transform:uppercase;letter-spacing:.18em;color:var(--muted);display:flex;align-items:center;gap:.5rem;transition:color .3s}
 .portrait .sound:hover{color:var(--foreground)}
+.vctrls{display:flex;justify-content:space-between;gap:1rem}
+#voiceLiquid{cursor:zoom-in}
+#voiceLiquid::after{content:"⤢";position:absolute;z-index:3;right:.6rem;bottom:.6rem;display:grid;place-items:center;width:2.25rem;height:2.25rem;border-radius:9999px;background:rgba(10,10,10,.55);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);color:#fff;font-size:1rem;pointer-events:none}
+@media (max-width:640px){.vctrls{flex-direction:column;gap:0}.vctrls .sound{padding:.45rem 0}}
+.card-meta a.v{display:inline-flex;align-items:center;justify-content:center;min-height:2.5rem;padding:.4rem 1rem;border:1px solid var(--accent-2);border-radius:999px;white-space:nowrap;transition:background .25s,color .25s}
+.card-meta a.v:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+@media (max-width:640px){.card-meta a.v{min-height:40px;padding:.4rem .85rem}}
 
 /* ── Apply / contact ── */
 .apply{padding-top:var(--section);padding-inline:var(--gutter)}
@@ -534,7 +541,7 @@ main{position:relative;width:100%;overflow-x:hidden}
       <span class="ln"><span>Content Creator</span></span>
     </h2>
     <div class="hero-desc fade-up" id="heroDesc">
-      <p>Whatever your starting point, Kass will meet you there. Real programming, genuine support, and a coach who is with you every step of the way.</p>
+      <p>Whatever your starting point, I'll meet you there. Real programming, genuine support, and a coach who is with you every step of the way.</p>
       <div class="cta-row">
         <a href="https://www.instagram.com/_kassdiarra/" target="_blank" rel="noopener" class="link-ghost">Instagram ↗</a>
         <a href="#apply" class="btn" data-scroll>Achieve Your Goals →</a>
@@ -569,7 +576,7 @@ main{position:relative;width:100%;overflow-x:hidden}
         <span class="ln"><span>No generic plans.</span></span>
         <span class="ln"><span>No empty <em>promises.</em></span></span>
       </h2>
-      <p class="story-body fade-up" data-io>Kass Diarra is a certified personal trainer and coach based in Dublin. He creates informative and educational gym content across social media, helping people train smarter and understand the process behind real results.</p>
+      <p class="story-body fade-up" data-io>I'm Kass Diarra, a certified personal trainer and coach based in Dublin. I create informative and educational gym content across social media, helping people train smarter and understand the process behind real results.</p>
     </div>
     <div class="span-6">
       <ul class="principles carousel" data-carousel>
@@ -600,7 +607,7 @@ main{position:relative;width:100%;overflow-x:hidden}
         <a href="#apply" data-scroll class="cover"><figure class="liquid" role="img" aria-label="1-to-1 personal training" data-mono data-liquid data-pos="center 30%" data-src="/hero.jpg" data-label="1-to-1 Training"></figure></a>
         <div class="card-row">
           <div><h3>1-to-1 Personal Training</h3><p>In-person sessions in Dublin with fully customised programming and a coach in your corner every rep.</p></div>
-          <div class="card-meta"><p class="k">Dublin</p><p class="v">Apply</p></div>
+          <div class="card-meta"><p class="k">Dublin</p><a class="v" href="#apply" data-scroll>Apply ↗</a></div>
         </div>
         <p class="card-cat">In Person</p>
       </article>
@@ -610,7 +617,7 @@ main{position:relative;width:100%;overflow-x:hidden}
         <a href="#apply" data-scroll class="cover"><figure class="liquid" role="img" aria-label="Online coaching" data-mono data-liquid data-pos="center 35%" data-src="/kass-about.jpg" data-label="Online Coaching"></figure></a>
         <div class="card-row">
           <div><h3>Online Coaching</h3><p>The same programming and weekly accountability, wherever you train. Check-ins, adjustments, real support.</p></div>
-          <div class="card-meta"><p class="k">Anywhere</p><p class="v">Apply</p></div>
+          <div class="card-meta"><p class="k">Anywhere</p><a class="v" href="#apply" data-scroll>Apply ↗</a></div>
         </div>
         <p class="card-cat">Remote</p>
       </article>
@@ -620,7 +627,7 @@ main{position:relative;width:100%;overflow-x:hidden}
         <a href="/recipe/" class="cover"><figure class="liquid" role="img" aria-label="Nutrition and recipes" data-mono data-liquid data-src="/images/redesign/nutrition-card.webp" data-label="Nutrition"></figure></a>
         <div class="card-row">
           <div><h3>Nutrition &amp; Recipes</h3><p>High protein recipes across low carb, high carb and craving cutters. Good food. No guesswork.</p></div>
-          <div class="card-meta"><p class="k">Free</p><p class="v">Meal Guide</p></div>
+          <div class="card-meta"><p class="k">Free</p><a class="v" href="/recipe/">View recipes ↗</a></div>
         </div>
         <p class="card-cat">Nutrition</p>
       </article>
@@ -639,7 +646,7 @@ main{position:relative;width:100%;overflow-x:hidden}
   </div>
   <dl class="stats">
     <div class="stat fade-up" data-io data-delay="0"><dd>100%</dd><dt>Customised programming, built around you</dt></div>
-    <div class="stat fade-up" data-io data-delay="110"><dd>1:1</dd><dt>Direct coaching with Kass himself</dt></div>
+    <div class="stat fade-up" data-io data-delay="110"><dd>1:1</dd><dt>Coached directly by me, every step</dt></div>
     <div class="stat fade-up" data-io data-delay="220"><dd>0</dd><dt>Generic plans or empty promises</dt></div>
     <div class="stat fade-up" data-io data-delay="330"><dd>48h</dd><dt>Response time on every application</dt></div>
   </dl>
@@ -663,7 +670,7 @@ main{position:relative;width:100%;overflow-x:hidden}
       </blockquote>
       <div class="portrait">
         <figure class="liquid" role="img" aria-label="Client transformation video" data-liquid data-video id="voiceLiquid" data-label="Client"></figure>
-        <button class="sound" id="soundBtn" type="button">Tap for sound ↗</button>
+        <div class="vctrls"><button class="sound" id="soundBtn" type="button">Tap for sound ↗</button><button class="sound" id="expandBtn" type="button">Expand ⤢</button></div>
       </div>
     </div>
   </div>
@@ -676,9 +683,9 @@ main{position:relative;width:100%;overflow-x:hidden}
       <h2 class="h-section h-contact reveal-lines" data-io>
         <span class="ln"><span>Ready to</span></span>
         <span class="ln"><span>train with</span></span>
-        <span class="ln"><span><em>Kass?</em></span></span>
+        <span class="ln"><span><em>me?</em></span></span>
       </h2>
-      <p class="apply-p fade-up" data-io>Limited spots available. Fill in the form and Kass will be in touch within 48 hours to discuss your goals.</p>
+      <p class="apply-p fade-up" data-io>Limited spots available. Fill in the form and I'll be in touch within 48 hours to discuss your goals.</p>
       <ul class="perks fade-up" data-io data-delay="90">
         <li><b>01</b>Response within 48 hours</li>
         <li><b>02</b>Complimentary consultation call</li>
@@ -701,14 +708,14 @@ main{position:relative;width:100%;overflow-x:hidden}
           <div class="f"><label for="fpain">What's held you back before?</label>
             <select id="fpain"><option value="" disabled selected>What's held you back?</option><option>Not enough time</option><option>Don't know where to start</option><option>Struggled to stay consistent</option><option>Tried before, didn't see results</option><option>Worried about the cost</option><option>Not confident enough yet</option><option>Not sure if coaching is right for me</option><option>Hard to trust the process</option></select>
           </div>
-          <div class="f"><label for="fmsg">Tell Kass about you</label><textarea id="fmsg" placeholder="Training history, schedule, anything relevant..."></textarea></div>
+          <div class="f"><label for="fmsg">Tell me about you</label><textarea id="fmsg" placeholder="Training history, schedule, anything relevant..."></textarea></div>
         </div>
         <button class="submit" id="submitBtn" type="button"><span id="submitTxt">Submit</span><span class="arr">↗</span></button>
-        <p class="form-note">By submitting you agree to our <a href="/privacy/">privacy policy</a>.</p>
+        <p class="form-note">By submitting you agree to my <a href="/privacy/">privacy policy</a>.</p>
       </div>
       <div class="form-ok" id="formOk">
         <h3>Submission <em>received.</em></h3>
-        <p>Thanks for your submission! Kass will be in touch soon.</p>
+        <p>Thanks for your submission! I'll be in touch soon.</p>
       </div>
     </div>
   </div>
@@ -739,18 +746,18 @@ main{position:relative;width:100%;overflow-x:hidden}
     <button type="button" class="appform-close" id="appformClose" aria-label="Close">&times;</button>
     <div id="appformBody">
       <h2 id="appformTitle">Try my<br><em>App for Free.</em></h2>
-      <p class="appform-intro">Leave your name and number and Kass will get you set up.</p>
+      <p class="appform-intro">Leave your name and number and I'll get you set up.</p>
       <form class="form" id="appformForm" novalidate>
         <div class="f"><label for="afName">Full name *</label><input type="text" id="afName" placeholder="Full name" autocomplete="name"></div>
         <div class="f"><label for="afPhone">Phone number *</label><input type="tel" id="afPhone" placeholder="08X XXX XXXX" autocomplete="tel" inputmode="tel"></div>
         <button type="submit" class="submit appform-submit" id="appformBtn"><span>Get Free Access</span><span class="arr">↗</span></button>
         <p class="appform-error" id="appformError">Something went wrong. Please try again.</p>
-        <p class="form-note">By submitting you agree to our <a href="/privacy/">privacy policy</a>.</p>
+        <p class="form-note">By submitting you agree to my <a href="/privacy/">privacy policy</a>.</p>
       </form>
     </div>
     <div class="appform-ok" id="appformOk">
       <h3>You're in.</h3>
-      <p>Kass will be in touch shortly.</p>
+      <p>I'll be in touch shortly.</p>
     </div>
   </div>
 </div>
@@ -970,6 +977,26 @@ list.querySelectorAll(".voice-btn").forEach(b => {
   ["pointerenter","focus","click"].forEach(ev => b.addEventListener(ev, () => setVoice(i)));
 });
 setVoice(0);
+/* Expand the testimonial video full screen, with sound and controls */
+const expandBtn = document.getElementById("expandBtn");
+function expandVideo(){
+  const m = vfig._media;
+  if(!m.getAttribute("src")){ m.src = voices[active].video; }
+  m.muted = false; m.controls = true; m.style.objectFit = "contain";
+  m.play().catch(()=>{});
+  if(m.requestFullscreen){ m.requestFullscreen().catch(() => { if(m.webkitEnterFullscreen) m.webkitEnterFullscreen(); }); }
+  else if(m.webkitEnterFullscreen){ m.webkitEnterFullscreen(); }
+}
+function leaveVideo(){
+  const m = vfig._media;
+  m.controls = false; m.muted = true; m.style.objectFit = "cover";
+  soundBtn.textContent = "Tap for sound ↗";
+  m.play().catch(()=>{});
+}
+expandBtn.addEventListener("click", expandVideo);
+vfig.addEventListener("click", e => { if(!document.fullscreenElement) expandVideo(); });
+document.addEventListener("fullscreenchange", () => { if(!document.fullscreenElement) leaveVideo(); });
+vfig._media.addEventListener("webkitendfullscreen", leaveVideo);
 soundBtn.addEventListener("click", () => {
   const m = vfig._media; m.muted = !m.muted; m.play().catch(()=>{});
   soundBtn.textContent = m.muted ? "Tap for sound ↗" : "Mute ↘";
